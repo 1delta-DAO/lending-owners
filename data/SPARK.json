@@ -1,6 +1,6 @@
 {
   "lenderKey": "SPARK",
-  "fetchedAt": "2026-12-02T04:12:08.320Z",
+  "fetchedAt": "2026-12-03T08:50:29.417Z",
   "markets": {
     "SPARK:1:0x18084fba666a33d37592fa2633fd49a74dd93a88": {
       "marketUid": "SPARK:1:0x18084fba666a33d37592fa2633fd49a74dd93a88",
@@ -19,7 +19,7 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-      "totalSupply": 1535.34316635,
+      "totalSupply": 1505.23826952,
       "owners": {
         "0x3eeb5e43bcb9ed151a13a2cfb584a171dcb1aeba": 261.5892436,
         "0xac860a0b1c178303a7f085f3842a157e91a241b1": 239.97966365,
@@ -33,7 +33,6 @@
         "0x30dbb37455163f0885fedd3985704b36c6c0ee6d": 53.5,
         "0x86529404440ae8223997bf3e3f0185d7680fb38b": 49.88045948,
         "0x0863b4b79d561d328e96c7b5b78c8c884f0dead4": 48.3483498,
-        "0x0ec221c395515805518905d9d213ef3ffebbac3d": 30.79913574,
         "0x5b820115610b53323a6e16f5ba664116eba42bb6": 16.16298692
       }
     },
@@ -42,9 +41,9 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f",
-      "totalSupply": 257369952.51889348,
+      "totalSupply": 257414443.5690325,
       "owners": {
-        "0x1601843c5e9bc251a3272907010afa41fa18347e": 236497771.921136,
+        "0x1601843c5e9bc251a3272907010afa41fa18347e": 236548495.85884595,
         "0x77565d50da284f4d614585e5de839197715dd771": 3000000
       }
     },
@@ -53,9 +52,9 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
-      "totalSupply": 100000000.276343,
+      "totalSupply": 100000553.741356,
       "owners": {
-        "0x1601843c5e9bc251a3272907010afa41fa18347e": 99999963.660866
+        "0x1601843c5e9bc251a3272907010afa41fa18347e": 99999963.673982
       }
     },
     "SPARK:1:0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
@@ -63,7 +62,7 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
-      "totalSupply": 1026728.9193561993,
+      "totalSupply": 1020903.1804078562,
       "owners": {
         "0xd848f54280f8fe8661b796e3bb8d8922c87af452": 132653.54441000248,
         "0x5ffcdb28b8cc958afe052947d43cb6af04833c37": 110725.3625738288,
@@ -77,11 +76,11 @@
         "0xf0bb20865277abd641a307ece5ee04e79073416c": 27770.146512820742,
         "0xc08b70ac00ad893686353413d9a83eb11151e802": 23816.650000000347,
         "0xb6569cf7c07921438349489ff7cc1e5fa9825514": 21714.501526181615,
-        "0xee2826453a4fd5afeb7ceffeef3ffa2320081268": 16275.431956179715,
+        "0xee2826453a4fd5afeb7ceffeef3ffa2320081268": 16785.327071591382,
         "0x13d0503352f34b751cacfbe27e694b58561f2983": 15916.305718177255,
-        "0xb8a451107a9f87fde481d4d686247d6e43ed715e": 14802.06200085297,
+        "0xb8a451107a9f87fde481d4d686247d6e43ed715e": 15314.047862848112,
+        "0x2178e1d614fefb2b304db58f07116d89f948fda1": 14966.753824126801,
         "0x0ea129c1bdb8f8aba308bec6214357988dbc3ff2": 13695.229714895917,
-        "0x2178e1d614fefb2b304db58f07116d89f948fda1": 11286.286443898827,
         "0xdcbe94c3d101553ac7d40a8515aa18b9534adfcd": 11024.120935877905,
         "0xe7fbd00a57f93104f78e51608cb7b23bd9ef7c2b": 10297.109525307675
       }
@@ -103,7 +102,7 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
-      "totalSupply": 15000001.053641925,
+      "totalSupply": 15000448.298587227,
       "owners": {
         "0x1601843c5e9bc251a3272907010afa41fa18347e": 15000000.049952416
       }
@@ -130,12 +129,12 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "totalSupply": 30144402.793447,
+      "totalSupply": 30144672.600611,
       "owners": {
-        "0x1601843c5e9bc251a3272907010afa41fa18347e": 13459341.028837,
-        "0x98911f273c90b237d3d5fcaa3d5d70816e95543b": 5123614.945847,
+        "0x1601843c5e9bc251a3272907010afa41fa18347e": 13065565.733351,
+        "0x98911f273c90b237d3d5fcaa3d5d70816e95543b": 6045373.986896,
         "0xa118d7d5460ba8f52d7633ef3a94091d9a12fae7": 3000000,
-        "0x9fdc62037b2086a7f8a03033c080c632aaaecafe": 2515079.558171,
+        "0x9fdc62037b2086a7f8a03033c080c632aaaecafe": 2068433.553652,
         "0x7852f22cefa8bd0d6a38a6dc3f76e6e88c091a7c": 1501104.651706,
         "0x19bd29e74c450ac73b49b5fb199a3d0d4c8f37b2": 963194.665263,
         "0x2178e1d614fefb2b304db58f07116d89f948fda1": 733454.663199,
@@ -168,7 +167,7 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xae78736cd615f374d3085123a210448e74fc6393",
-      "totalSupply": 3407.243216630511,
+      "totalSupply": 3407.24321858282,
       "owners": {
         "0x9ca1d6e730eb9fbfd45c9ff5f0ac4e3d172d8f4d": 2271.8846509321143,
         "0xb179a578d90973f9ac0942ab3205a32d40f54240": 312.0282376796646,
@@ -198,7 +197,7 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-      "totalSupply": 517267.1343167132,
+      "totalSupply": 520040.9060363667,
       "owners": {
         "0x99926ab8e1b589500ae87977632f13cf7f70f242": 66061.9105869318,
         "0x9cc65c0560acdb03c4e7cef83e02fbe413920f98": 65560.15253929423,
@@ -208,7 +207,7 @@
         "0x5f39a6fb00b3e4bd7369cb40b22cf7088044136b": 30438.001675791475,
         "0x5ffcdb28b8cc958afe052947d43cb6af04833c37": 28166.771164141035,
         "0x267ed5f71ee47d3e45bb1569aa37889a2d10f91e": 27156.16217285566,
-        "0x1601843c5e9bc251a3272907010afa41fa18347e": 23343.61952395491,
+        "0x1601843c5e9bc251a3272907010afa41fa18347e": 23324.794984462573,
         "0x9927190b2dec3c5efa725edb6ec0cc676d12fa77": 13200,
         "0x4f0aa5900b8292273b2f9a178d5468f8048bb9a9": 10417.90678460803,
         "0x9fc3dc011b461664c835f2527fffb1169b3c213e": 10000,
@@ -222,14 +221,14 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "totalSupply": 1961.48697735,
+      "totalSupply": 1986.99189118,
       "owners": {
         "0xe40d278afd00e6187db21ff8c96d572359ef03bf": 580.00066099,
         "0xd09f16830172e6073e8e5ee5053f35010f1c7d7a": 263.63189113,
         "0x7efc5f1d8955d16516189548d679f6f92940fb62": 230.01571612,
         "0xc6877a65349b0fa45cc61a267ee682c7abf2b369": 167.1715838,
+        "0xc5655450d4d738869d003b24b4ded842cea5af78": 121.02473872,
         "0x5f4cfc9da95909d976b502de496bc3bacdfcb0a0": 119.84838121,
-        "0xc5655450d4d738869d003b24b4ded842cea5af78": 94.02362987,
         "0x43911ee0012cdabf825d1ffe3a3e372c9d477618": 58.9572407,
         "0x51ee2a17d0edad210b9bf1f15e42eb8c113a4572": 49.2657629,
         "0x7b3e637e0e27a6657cd7c21a5f46f90c6ea72307": 26.3073721,
@@ -242,7 +241,7 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
-      "totalSupply": 19793.68222261035,
+      "totalSupply": 19793.682584840728,
       "owners": {
         "0xa122687285dc5012141055a801045f069112e7c6": 5372.212309826308,
         "0xcfcce06af0ee209dfa340247199057fe619c98c9": 1555.97420848022,
@@ -268,11 +267,11 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-      "totalSupply": 305502064.017334,
+      "totalSupply": 305831368.190982,
       "owners": {
-        "0x1601843c5e9bc251a3272907010afa41fa18347e": 277315045.610991,
+        "0x1601843c5e9bc251a3272907010afa41fa18347e": 277838603.763317,
         "0xba622437b70d86eadd6f2f5fb7a5124270c35705": 14463926.780329,
-        "0x81133a5d99fd133be1c0d16ec72aee5c83fe82d3": 8738355.837121
+        "0x81133a5d99fd133be1c0d16ec72aee5c83fe82d3": 8541613.095946
       }
     },
     "SPARK:1:0xdc035d45d973e3ec169d2276ddab16f1e407384f": {
@@ -280,9 +279,9 @@
       "lenderKey": "SPARK",
       "chainId": "1",
       "underlying": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
-      "totalSupply": 578822661.8182153,
+      "totalSupply": 575242049.4127645,
       "owners": {
-        "0x1601843c5e9bc251a3272907010afa41fa18347e": 578727017.3580656
+        "0x1601843c5e9bc251a3272907010afa41fa18347e": 575153251.7257311
       }
     },
     "SPARK:1:0xe343167631d89b6ffc58b88d6b7fb0228795491d": {
@@ -314,7 +313,7 @@
       "lenderKey": "SPARK",
       "chainId": "100",
       "underlying": "0x6a023ccd1ff6f2045c3309768ead9e68f978f6e1",
-      "totalSupply": 5.759993573412264,
+      "totalSupply": 5.759993573412751,
       "owners": {
         "0xc7a1dde5fc21fdd1a18b2df136cb0a37f6f13620": 0.6158628835487097,
         "0xb9e6dbfa4de19cced908bcbfe1d015190678ab5f": 0.29056859221380177,
@@ -329,7 +328,7 @@
       "lenderKey": "SPARK",
       "chainId": "100",
       "underlying": "0x6c76971f98945ae98dd7d4dfca8711ebea946ea6",
-      "totalSupply": 20.78643576450233,
+      "totalSupply": 20.78643576956856,
       "owners": {
         "0x9b8eabbcbe8d6b33037e85a515679d118039861e": 9.977143173702425,
         "0x59c7acc0695b57e5bcc36b70c3d3fd0edbcf8eb6": 6.281263977836828,
@@ -390,15 +389,15 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26539958,
-      "rpcBlock": 26539958,
+      "subgraphBlock": 26548527,
+      "rpcBlock": 26548527,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "100": {
-      "subgraphBlock": 49574939,
-      "rpcBlock": 49574938,
-      "blocksBehind": 0,
+      "subgraphBlock": 49595168,
+      "rpcBlock": 49595169,
+      "blocksBehind": 1,
       "minutesBehind": 0
     }
   }

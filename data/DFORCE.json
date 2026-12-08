@@ -1,6 +1,6 @@
 {
   "lenderKey": "DFORCE",
-  "fetchedAt": "2026-12-07T12:51:39.995Z",
+  "fetchedAt": "2026-12-08T14:01:22.471Z",
   "markets": {
     "DFORCE:1:0x0000000000000000000000000000000000000000": {
       "marketUid": "DFORCE:1:0x0000000000000000000000000000000000000000",
@@ -49,7 +49,7 @@
       "lenderKey": "DFORCE",
       "chainId": "1",
       "underlying": "0x431ad2ff6a9c365805ebad47ee021148d6f7dbe0",
-      "totalSupply": 9040371.581370637,
+      "totalSupply": 309244.95937705704,
       "owners": {
         "0x9654f3c099d06d06be7250396911a5fb997980de": 304350.9584938652
       }
@@ -81,10 +81,10 @@
       "lenderKey": "DFORCE",
       "chainId": "1",
       "underlying": "0x68749665ff8d2d112fa859aa293f07a622782f38",
-      "totalSupply": 0.018504,
+      "totalSupply": 0.013504,
       "owners": {
-        "0x35137867d87bf78f8c4340c00872930cbb5f92e0": 0.011076,
-        "0x69c1a51711b061e5935c648beb16e349898b17df": 0.007428
+        "0x69c1a51711b061e5935c648beb16e349898b17df": 0.007428,
+        "0x35137867d87bf78f8c4340c00872930cbb5f92e0": 0.006076
       }
     },
     "DFORCE:1:0x6b175474e89094c44da98b954eedeac495271d0f": {
@@ -188,9 +188,9 @@
       "lenderKey": "DFORCE",
       "chainId": "1",
       "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "totalSupply": 0.00042776,
+      "totalSupply": 0.00012776,
       "owners": {
-        "0x35137867d87bf78f8c4340c00872930cbb5f92e0": 0.00042776
+        "0x35137867d87bf78f8c4340c00872930cbb5f92e0": 0.00012776
       }
     },
     "DFORCE:1:0xd533a949740bb3306d119cc777fa900ba034cd52": {
@@ -280,13 +280,12 @@
       "lenderKey": "DFORCE",
       "chainId": "10",
       "underlying": "0x4200000000000000000000000000000000000042",
-      "totalSupply": 15507.252601089805,
+      "totalSupply": 13998.693597055537,
       "owners": {
         "0xf4f6f183264d2d77cb008ccfb495f3436662290a": 4143.580369384863,
         "0x357a504228e1c671f064d9346c18adc3a31bf9ed": 3615.6039056216673,
         "0xf6178265771970573bc08540e1c2309be066c6a5": 2814.9838736893007,
-        "0x457826648591ea83b28dc8140a7e8952c84ca7a5": 2726.208103498423,
-        "0xcb6586874cc04b01cc4fdb777de502cea7b3d6c1": 1570.3451732331055
+        "0x457826648591ea83b28dc8140a7e8952c84ca7a5": 2726.208103498423
       }
     },
     "DFORCE:10:0x68f180fcce6836688e9084f035309e29bf0a2095": {
@@ -824,7 +823,7 @@
       "lenderKey": "DFORCE",
       "chainId": "56",
       "underlying": "0xbc404429558292ee2d769e57d57d6e74bbd2792d",
-      "totalSupply": 49430.854577339196,
+      "totalSupply": 49414.7306853392,
       "owners": {
         "0x69c1a51711b061e5935c648beb16e349898b17df": 26085.398440162207,
         "0x357a504228e1c671f064d9346c18adc3a31bf9ed": 22750
@@ -870,27 +869,27 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26578454,
-      "rpcBlock": 26578454,
+      "subgraphBlock": 26585942,
+      "rpcBlock": 26585942,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "10": {
-      "subgraphBlock": 160524560,
-      "rpcBlock": 160524563,
-      "blocksBehind": 3,
+      "subgraphBlock": 160569852,
+      "rpcBlock": 160569854,
+      "blocksBehind": 2,
       "minutesBehind": 0
     },
     "56": {
-      "subgraphBlock": 137957962,
-      "rpcBlock": 137957963,
+      "subgraphBlock": 138159168,
+      "rpcBlock": 138159169,
       "blocksBehind": 1,
       "minutesBehind": 0
     },
     "42161": {
-      "subgraphBlock": 531108999,
-      "rpcBlock": 531109001,
-      "blocksBehind": 2,
+      "subgraphBlock": 531437508,
+      "rpcBlock": 531437506,
+      "blocksBehind": 0,
       "minutesBehind": 0
     }
   }

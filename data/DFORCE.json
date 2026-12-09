@@ -1,13 +1,13 @@
 {
   "lenderKey": "DFORCE",
-  "fetchedAt": "2026-12-08T14:01:22.471Z",
+  "fetchedAt": "2026-12-09T16:05:06.771Z",
   "markets": {
     "DFORCE:1:0x0000000000000000000000000000000000000000": {
       "marketUid": "DFORCE:1:0x0000000000000000000000000000000000000000",
       "lenderKey": "DFORCE",
       "chainId": "1",
       "underlying": "0x0000000000000000000000000000000000000000",
-      "totalSupply": 23.699790014568666,
+      "totalSupply": 23.585899047310228,
       "owners": {
         "0x84373c23c2499d963b412a2fc2ddc83f78a2656d": 17.087591752504512,
         "0x24f9d9a741c915956165b5217168a8e3b3dbee27": 6
@@ -258,7 +258,7 @@
       "underlying": "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb",
       "totalSupply": 0.17697923259843254,
       "owners": {
-        "0xb9802440b4501111769cfb508f947f492467e58f": 0.017176907517461953,
+        "0xb9802440b4501111769cfb508f947f492467e58f": 0.0169345263925654,
         "0x90cd03a2dc6bdbd6d24eeb69f3fdebaddd1459af": 0.01
       }
     },
@@ -389,7 +389,7 @@
       "lenderKey": "DFORCE",
       "chainId": "42161",
       "underlying": "0x0000000000000000000000000000000000000000",
-      "totalSupply": 1.9511896265708812,
+      "totalSupply": 1.9121927950189168,
       "owners": {
         "0xab64a93221236cdfa9d066432ba9897d3deeb224": 0.25,
         "0x08f21a88f16d9eee4994ccdefd1ddd166146103f": 0.18288304059307103,
@@ -400,7 +400,6 @@
         "0x733371d7c15acecf9e120dd037d6bcdb6e069148": 0.05,
         "0x955763d87fb26b24dff0a7c30ed17611c7c1e856": 0.05,
         "0x7014e6b417dce30c595b820306178242338ebbd6": 0.04861793001209653,
-        "0xcb6586874cc04b01cc4fdb777de502cea7b3d6c1": 0.0386578627823472,
         "0x1539bb170d5eace35232d597155f6c6974dc74b1": 0.03,
         "0x736831a04fd126ffd8b49362687feae28c654b81": 0.03,
         "0x457d6485fefb0334ce32abb4c407158e36fe1839": 0.022303915942925114,
@@ -761,9 +760,13 @@
       "lenderKey": "DFORCE",
       "chainId": "56",
       "underlying": "0x55d398326f99059ff775485246999027b3197955",
-      "totalSupply": 235757.7725941852,
+      "totalSupply": 24246.624483607447,
       "owners": {
-        "0x7069cfd7bd3b1a2e1fa736e64daa4516136f5662": 18327.68948984756
+        "0x7069cfd7bd3b1a2e1fa736e64daa4516136f5662": 18327.68948984756,
+        "0xe867cc15f6d6839d1e479041fda51ffc6db764e6": 1841.6119092019276,
+        "0xcdf097fc05a129c20bf8cef3c998e895fc0d6200": 1690.5837350000002,
+        "0x7717eda4e402719899d7f530ae8c9f505012ec23": 486.73782379044206,
+        "0xe934fed302e4af2c280e6c44883004d83b9f8c58": 347.2816204533317
       }
     },
     "DFORCE:56:0x7083609fce4d1d8dc0c979aab8c869ea2c873402": {
@@ -869,26 +872,26 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26585942,
-      "rpcBlock": 26585942,
+      "subgraphBlock": 26593701,
+      "rpcBlock": 26593701,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "10": {
-      "subgraphBlock": 160569852,
-      "rpcBlock": 160569854,
-      "blocksBehind": 2,
+      "subgraphBlock": 160616765,
+      "rpcBlock": 160616766,
+      "blocksBehind": 1,
       "minutesBehind": 0
     },
     "56": {
-      "subgraphBlock": 138159168,
-      "rpcBlock": 138159169,
+      "subgraphBlock": 138367493,
+      "rpcBlock": 138367494,
       "blocksBehind": 1,
       "minutesBehind": 0
     },
     "42161": {
-      "subgraphBlock": 531437508,
-      "rpcBlock": 531437506,
+      "subgraphBlock": 531773342,
+      "rpcBlock": 531773312,
       "blocksBehind": 0,
       "minutesBehind": 0
     }

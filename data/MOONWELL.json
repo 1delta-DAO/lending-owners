@@ -1,6 +1,6 @@
 {
   "lenderKey": "MOONWELL",
-  "fetchedAt": "2026-12-09T18:33:50.428Z",
+  "fetchedAt": "2026-12-10T20:24:52.018Z",
   "markets": {
     "MOONWELL:8453:0x04c0599ae5a44757c0af6f9ec3b93da8976c150a": {
       "marketUid": "MOONWELL:8453:0x04c0599ae5a44757c0af6f9ec3b93da8976c150a",
@@ -80,7 +80,7 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0x4200000000000000000000000000000000000006",
-      "totalSupply": 1265.237385808287,
+      "totalSupply": 1268.9317846547128,
       "owners": {
         "0xa2ee86d40add561d7f6176e961c7a12734cd87d6": 333.02769440208016,
         "0x61a985c7f057c71166ce1613873ef212ce8d2e3f": 137.19225550945941,
@@ -127,7 +127,7 @@
         "0x9e42ecb97cbe4af03d497c00c411b8cffa3eac23": 17608.414424,
         "0x72e056cd5d9e76b311a5367ba1a1be43f79dae3c": 16479.650195,
         "0x6149ee4d59c0edae137788185a827f05e75bb5e0": 9168.447745,
-        "0xbf65b64721cada18d23dfc68050dcdfe91fea897": 8125.167027,
+        "0xbf65b64721cada18d23dfc68050dcdfe91fea897": 8116.283414,
         "0x5550d586673be20581a88956114081f16bb6787f": 7201.676414,
         "0x1280edc79bc0e67863c94fd807629410f4d93d7d": 5637.043566,
         "0x69cf555c7dd2f76b7b46a02da3820a196d909a24": 5616.857935,
@@ -189,9 +189,9 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "totalSupply": 5977906.024613,
+      "totalSupply": 5978424.371938,
       "owners": {
-        "0x403de9b413c03263501f8aae978955a26c99fe6d": 894520.716643,
+        "0x403de9b413c03263501f8aae978955a26c99fe6d": 894982.912547,
         "0xadae804a659b0d0aa7aa509a393361dec56bf1e0": 350000.026636,
         "0x81728a08a97784cc096d6aef346fdc21d20aa975": 236154.696413,
         "0x765e9af7210c2d120096ce5b5709e8060b710474": 234583.702476,
@@ -201,9 +201,9 @@
         "0xa5cf54d5ee226f695bc6ad2931f9520d0f2c1b53": 116813.977146,
         "0x238c8062fd03635881d69bd7d519a369b1fe363c": 110445.859389,
         "0xcc3a9975531eeeb5fdb5bc1cb0796dd54138f9ea": 104799.599841,
-        "0xd0f2c8f362f0d25c6083a3bc4f084f3199868564": 97777.524334,
+        "0xd0f2c8f362f0d25c6083a3bc4f084f3199868564": 97925.527165,
         "0x07927fff2b62383f9b93e0fd84ae090d3751d523": 84341.300062,
-        "0xbc8dd54d1ae1b738b40ffddccee1428b178fa80b": 83888.980085,
+        "0xbc8dd54d1ae1b738b40ffddccee1428b178fa80b": 83888.912715,
         "0x8df0a1fbd29a0c90e7b8629c529e8ecf03a851ae": 82654.078149,
         "0x40defabf5b206b7511cdb0bb132d4b3e0eb885bf": 63652.228349,
         "0x14220aed9ea749d30f5b177d0d6532716b7c0196": 63264.295307
@@ -214,13 +214,13 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-      "totalSupply": 1366856.1185744253,
+      "totalSupply": 1357869.3551606126,
       "owners": {
         "0xc7a9d46af0e907e86c3eda1c0fb51840fb26278a": 71355.3149635356,
         "0xbb7809a2bf7b788cbef16ca8f1e9d8ab44756c90": 65224.78453481139,
-        "0xb6a83f27b9eca3811439c7b863321e0dad26ae58": 61448.27886893519,
         "0x68a9bcfd930e6e328edfb312e2264891457b5773": 58592.18557487293,
         "0x38f927ae96c428397f29fc0d9a8ae72e7b3029a9": 55001.22263695409,
+        "0xb6a83f27b9eca3811439c7b863321e0dad26ae58": 51811.720801624324,
         "0x9741cd9e20bee4e4dbd04a560426cf03e8904818": 45017.99044920891,
         "0x53447a2325e3d05a355900dc629df49f1992889c": 40893.47778287502,
         "0x13b2d56de62f65cfd389cb6a2f275c272d7c850e": 37884.81032448141,
@@ -242,7 +242,7 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0xa88594d404727625a9437c3f886c7643872296ae",
-      "totalSupply": 107973908.18488792,
+      "totalSupply": 107974323.8477628,
       "owners": {
         "0xa2ee86d40add561d7f6176e961c7a12734cd87d6": 94571319.44332385,
         "0x3cf7d9e137044cd655357d99eaa4327bc9455854": 3818611.5288283094,
@@ -308,9 +308,9 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
-      "totalSupply": 454.4573927672928,
+      "totalSupply": 454.51490495313374,
       "owners": {
-        "0x4c1a699166cd60473040d0618c47ad82251b9d0f": 200.46167123253096,
+        "0x4c1a699166cd60473040d0618c47ad82251b9d0f": 200.19884859307365,
         "0xa356d8fb4dd09bbe034fd2b8255fddde989d832d": 60.70225562797597,
         "0xa37478676a7a86a6fb9e8d57d3e543eac8140a95": 32.10369478294462,
         "0x918a22a014883f17580d86986cf87a62d29fb8ee": 21.960535613000367,
@@ -360,7 +360,7 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "totalSupply": 57.41102878,
+      "totalSupply": 57.41101541,
       "owners": {
         "0x5c70b3f22595caf8314f77dabc628363aaee18ad": 4.97048811,
         "0x5076addc4a348e31b7d07a21fe89bfd12f499428": 3.52133775,
@@ -395,7 +395,7 @@
       "lenderKey": "MOONWELL",
       "chainId": "8453",
       "underlying": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
-      "totalSupply": 7763.772008,
+      "totalSupply": 7763.450092,
       "owners": {
         "0x42246d1c329db6a3016a863e37880dd68a3f92f9": 996.946852,
         "0xf1f9920b8c0590a98985823678295a5ed68787d9": 697.882555,
@@ -440,9 +440,9 @@
   },
   "chainFreshness": {
     "8453": {
-      "subgraphBlock": 68254275,
-      "rpcBlock": 68254274,
-      "blocksBehind": 0,
+      "subgraphBlock": 68719584,
+      "rpcBlock": 68719586,
+      "blocksBehind": 2,
       "minutesBehind": 0
     }
   }

@@ -1,6 +1,6 @@
 {
   "lenderKey": "SILO",
-  "fetchedAt": "2026-12-09T19:31:14.389Z",
+  "fetchedAt": "2026-12-10T21:29:48.855Z",
   "markets": {
     "SILO_V2_A94AF3162465901B8098D896C3E772D2C97160BC:42161:0xfd625acff4227f4fc5eb904104030c308a4b3457": {
       "marketUid": "SILO_V2_A94AF3162465901B8098D896C3E772D2C97160BC:42161:0xfd625acff4227f4fc5eb904104030c308a4b3457",
@@ -23,7 +23,7 @@
       "lenderKey": "SILO_V2",
       "chainId": "42161",
       "underlying": "0x3d9907f9a368ad0a51be60f7da3b97cf940982d8",
-      "totalSupply": 1681.876207394636,
+      "totalSupply": 1703.8593885296816,
       "owners": {
         "0xd8dc994fe2b075c697e5051c89b713bf15fa9294": 24.99996669935376
       }
@@ -118,7 +118,6 @@
         "0x9089d2e69c4bebc9f021d030cf318b6a95701b90": 1.545848,
         "0xd670a99b9ad6b9fe256294f51cfe5f38e51d54aa": 1.476868,
         "0xd75dd12934238c585dde62753285caa65743d01f": 1.271096,
-        "0xa27fc81b2fd58d097b493781974a9074c1ca774b": 1.197204,
         "0x92274cf310c321932a902b99ea7859f7b34da768": 1.079624,
         "0xe83d0942b873e019a17c2a908b100d1051387ca3": 1.010942,
         "0x12209e5b450b0ea92b62da70eb6221b69f380fd0": 1,
@@ -146,7 +145,7 @@
       "lenderKey": "SILO_V3",
       "chainId": "1",
       "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-      "totalSupply": 0.0100871,
+      "totalSupply": 0.01008743,
       "owners": {
         "0x0b38194c27a9127c4ec828c3c2ed3dc49a478971": 0.00999994
       }
@@ -154,14 +153,14 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26594729,
-      "rpcBlock": 26594729,
+      "subgraphBlock": 26602498,
+      "rpcBlock": 26602498,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "42161": {
-      "subgraphBlock": 531819560,
-      "rpcBlock": 531819558,
+      "subgraphBlock": 532163800,
+      "rpcBlock": 532163798,
       "blocksBehind": 0,
       "minutesBehind": 0
     }

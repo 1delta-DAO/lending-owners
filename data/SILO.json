@@ -1,6 +1,6 @@
 {
   "lenderKey": "SILO",
-  "fetchedAt": "2026-12-13T20:29:43.733Z",
+  "fetchedAt": "2026-12-14T23:41:33.921Z",
   "markets": {
     "SILO_V2_A94AF3162465901B8098D896C3E772D2C97160BC:42161:0xfd625acff4227f4fc5eb904104030c308a4b3457": {
       "marketUid": "SILO_V2_A94AF3162465901B8098D896C3E772D2C97160BC:42161:0xfd625acff4227f4fc5eb904104030c308a4b3457",
@@ -23,7 +23,7 @@
       "lenderKey": "SILO_V2",
       "chainId": "42161",
       "underlying": "0x3d9907f9a368ad0a51be60f7da3b97cf940982d8",
-      "totalSupply": 1763.927277162626,
+      "totalSupply": 1787.0330227168158,
       "owners": {
         "0xd8dc994fe2b075c697e5051c89b713bf15fa9294": 24.99996669935376
       }
@@ -60,7 +60,7 @@
         "0x3c1ce4d9e147e2787c3d450abd6df32e1e26aaa6": 320.428695,
         "0x9a5eca1b228e47a15bd9fab07716a9fce9eebfb5": 237.415448,
         "0xf42b1ac078b2144bfce9fdc7e197685ceda42011": 137.041621,
-        "0x24305e6911cf5bc5241347befc7a322314bf4aec": 119.475778,
+        "0x24305e6911cf5bc5241347befc7a322314bf4aec": 120.661662,
         "0x8fa801bf60aa6b0be41b2b6ac0dd763e3189fd63": 99.844638,
         "0x3c13b63fd55187f90f1681773f2de7035775f229": 99.709213,
         "0x74e89173290df985ec6472a4bd94ffd817d8d140": 99.639164,
@@ -68,7 +68,7 @@
         "0x00f6a4cdbb566a414e40c07a7637d5faef3a8792": 91.139845,
         "0xe32d145707af2066c9270fb7608919df6b986c53": 90.435204,
         "0x01572976a561a85234d93288e90917ee55603ea7": 88.948283,
-        "0x502537b1491065d733f3a48b6a6c287a74aa519b": 83.859396,
+        "0x502537b1491065d733f3a48b6a6c287a74aa519b": 81.796148,
         "0x51f678a2c213e058674c812943276d8d69b0f2f3": 51.128499,
         "0x09cc15dda77789d42c0133c909e88fb6e3af793a": 44.806316,
         "0xda297926b27df919ba929c4334883d25c6fdc906": 42.371919,
@@ -145,7 +145,7 @@
       "lenderKey": "SILO_V3",
       "chainId": "1",
       "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-      "totalSupply": 0.01008833,
+      "totalSupply": 0.01008868,
       "owners": {
         "0x0b38194c27a9127c4ec828c3c2ed3dc49a478971": 0.00999994
       }
@@ -153,14 +153,14 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26623735,
-      "rpcBlock": 26623735,
+      "subgraphBlock": 26631875,
+      "rpcBlock": 26631875,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "42161": {
-      "subgraphBlock": 533042289,
-      "rpcBlock": 533042287,
+      "subgraphBlock": 533374300,
+      "rpcBlock": 533374298,
       "blocksBehind": 0,
       "minutesBehind": 0
     }

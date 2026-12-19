@@ -1,6 +1,6 @@
 {
   "lenderKey": "DFORCE",
-  "fetchedAt": "2026-12-18T09:15:33.093Z",
+  "fetchedAt": "2026-12-19T08:57:22.219Z",
   "markets": {
     "DFORCE:1:0x0000000000000000000000000000000000000000": {
       "marketUid": "DFORCE:1:0x0000000000000000000000000000000000000000",
@@ -865,26 +865,26 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26656274,
-      "rpcBlock": 26656274,
+      "subgraphBlock": 26663357,
+      "rpcBlock": 26663357,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "10": {
-      "subgraphBlock": 160993278,
-      "rpcBlock": 160993278,
+      "subgraphBlock": 161035933,
+      "rpcBlock": 161035933,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "56": {
-      "subgraphBlock": 140039483,
-      "rpcBlock": 140039483,
+      "subgraphBlock": 140228955,
+      "rpcBlock": 140228955,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "42161": {
-      "subgraphBlock": 534423849,
-      "rpcBlock": 534423843,
+      "subgraphBlock": 534726841,
+      "rpcBlock": 534726837,
       "blocksBehind": 0,
       "minutesBehind": 0
     }

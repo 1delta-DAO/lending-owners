@@ -1,6 +1,6 @@
 {
   "lenderKey": "AAVE_V3",
-  "fetchedAt": "2026-12-19T02:55:46.827Z",
+  "fetchedAt": "2026-12-20T02:40:55.661Z",
   "markets": {
     "AAVE_V3:1:0x07041776f5007aca2a54844f50503a18a72a8b68": {
       "marketUid": "AAVE_V3:1:0x07041776f5007aca2a54844f50503a18a72a8b68",
@@ -49,7 +49,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
-      "totalSupply": 786.6674485840293,
+      "totalSupply": 786.3475637505156,
       "owners": {
         "0xebce5936d8bb62a1ec7350e17ccc559d0394fddb": 161.01377554282948,
         "0x7dc5aa56b73105b1e22fb6936c21b13d2f882f46": 145.00352265221142,
@@ -75,7 +75,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
-      "totalSupply": 38259228.654481,
+      "totalSupply": 38152243.857923,
       "owners": {
         "0xf821cb496e8bb0e175c9f23ac0b1ccca58d3101e": 4882438.967974,
         "0xfeb016d0d14ac0fa6d69199608b0776d007203b2": 3498770.161528,
@@ -84,7 +84,7 @@
         "0x2650df0e50e61327381466b5526406d0d4994cc2": 1734396.440366,
         "0xb62cee5445c5fc01e040905b18f5412675e86a5c": 1622181.866108,
         "0x5fc2b3ae0a4273e954a48b55781ad15a0cbe9036": 1405374.769363,
-        "0x4167785e9f3ecd173aa4c21ab6fb1abb4d5be050": 1185585.307872,
+        "0x4167785e9f3ecd173aa4c21ab6fb1abb4d5be050": 1188175.417645,
         "0x85a51c9a326dbc25a4fcc2000bd318af3f2f26fe": 934366.217689,
         "0xc055730b7207f52ba7c7c51fc49352c200f33aa4": 863234.224153,
         "0x506109c8c43b1838a466f37dc3f57019fa0537ca": 850864.688429,
@@ -94,8 +94,8 @@
         "0x90be4e1da4bb2f464576749abac99774148bc9a2": 670000.045929,
         "0xf7df5b9debdcceeca25a99c9362adc9355d7a82d": 584999.028117,
         "0xd1746bfa06c093af93cabb4c31f818d47989b821": 499999.999999,
-        "0xb24c02148f36c138c1f82b5cf05ec4f67e88a77c": 496573.458801,
         "0x4c180462a051ab67d8237ede2c987590df2fbbe6": 493560.260583,
+        "0xb24c02148f36c138c1f82b5cf05ec4f67e88a77c": 486593.679787,
         "0x30030383d959675ec884e7ec88f05ee0f186cc06": 426525.570908,
         "0x907eb8646e54beb2e372af4804322e70db505b54": 426392.194892
       }
@@ -115,7 +115,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
-      "totalSupply": 344571.789054158,
+      "totalSupply": 344557.74448227277,
       "owners": {
         "0x092a8aff403d74cc6d50d4b45e31930b717862f0": 264955.6387789184,
         "0x0fc4b69958cb2fa320a96d54168b89953a953fbf": 19311.292597,
@@ -130,7 +130,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
-      "totalSupply": 37347.59829667,
+      "totalSupply": 37172.38370014,
       "owners": {
         "0xabdbbd00fad79b257e7313b398a1ea10d9eef8d6": 1974.42882328,
         "0x0a0fa2b02ae73bd9eb4c1e086458099eca42476e": 1054.39902628,
@@ -143,7 +143,7 @@
         "0x3971b9c0b99503475ed6c6e041a453ce917c30b7": 500.56309174,
         "0x29fd045c087804190182815344b6bd598b8b06b4": 460.01000065,
         "0x941ad3ebd8321797b9b53a87ade232e5d85973d1": 420.00000053,
-        "0x3b94e9fa105551b700e4965bf13db3153bb26557": 387.92063348
+        "0x3b94e9fa105551b700e4965bf13db3153bb26557": 377.35237299
       }
     },
     "AAVE_V3:1:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0": {
@@ -202,7 +202,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x40d16fc0246ad3160ccc09b8d0d3a2cd28ae6c2f",
-      "totalSupply": 135356532.74215466,
+      "totalSupply": 135366631.65947354,
       "owners": {
         "0x5513224daaeabca31af5280727878d52097afa05": 135000000
       }
@@ -212,17 +212,17 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
-      "totalSupply": 551383477.4164394,
+      "totalSupply": 547788339.493878,
       "owners": {
-        "0xa711a3a64f2b2d7e05dc3f564d3862d7499c6d69": 360334460.5616334,
-        "0xaf9b98d2acde5f13eaeaeb0101273cdfa86dcc95": 45198990.75765493,
+        "0xa711a3a64f2b2d7e05dc3f564d3862d7499c6d69": 360629406.53646016,
+        "0xaf9b98d2acde5f13eaeaeb0101273cdfa86dcc95": 41604750.442579724,
         "0xd93814273b33dd33b32cd345225cfb65deb048dd": 35981613.779129,
         "0x68e7e72938db36a5cbbca7b52c71dbbaadfb8264": 18305928.103911337,
         "0xda43cce1263c1b8c8bfacf517fc7dd19d7dd41bd": 17869510.349467434,
         "0x42715ba91deda3c692b9f540cee2fbb4dae78bbb": 12358875.462401235,
         "0x3be3a8613dc18554a73773a5bfb8e9819d360dc0": 11405588.805887522,
         "0x2e3dc205e5687e02eb4bea4f657c9572a83490e5": 10374166.545113718,
-        "0x67c3b4e8a1bea52e2a5e3311cc1962379022257a": 7477310.240906997,
+        "0x67c3b4e8a1bea52e2a5e3311cc1962379022257a": 7478258.8940232415,
         "0xbcb76036c703ea46710bc7995a71ed00334f98b0": 6458331.782359998,
         "0x38ad13d4878c1a38136fa66c884dddf67280d136": 5589868.00972417
       }
@@ -243,7 +243,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x514910771af9ca656af840dff83e8264ecf986ca",
-      "totalSupply": 6989275.361534774,
+      "totalSupply": 6988748.0967326,
       "owners": {
         "0x925713c121423e7bbf7045ff163bdbc0a298207a": 499997.97967633867,
         "0xc3b2fc58a3a54739e303b5e7c53bd6021d1d56dd": 455574.5752008892,
@@ -306,7 +306,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x5f98805a4e8be255a32880fdec7f6728c6568ba0",
-      "totalSupply": 1030728.3642653389,
+      "totalSupply": 1030898.687319131,
       "owners": {
         "0xfeb016d0d14ac0fa6d69199608b0776d007203b2": 1009662.9275912088
       }
@@ -362,7 +362,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x68749665ff8d2d112fa859aa293f07a622782f38",
-      "totalSupply": 14709.595712,
+      "totalSupply": 14647.245223,
       "owners": {
         "0x1143f311776aa2a7885d7416078e1fb5059756e1": 3143.542128,
         "0xadfd7fa3ef9e23c3b44f2384dad5bb876f15e00e": 2962.586555,
@@ -371,8 +371,8 @@
         "0xe04f351a6efa118d7ffc9d4c2d74a366a5ecb0c5": 986.788451,
         "0xc95c5f74977993e0669adff904be2b23db987b50": 447.682491,
         "0x2396a1e8a46bd28cb2eb12f5e8704e18f30f0b7c": 422.751485,
-        "0xc75a34b58a6547e243c8a29e18fbe58b36363a74": 364.741751,
         "0xd635b76c743f124fa01d5a1af3a103274d6411a7": 310.402766,
+        "0xc75a34b58a6547e243c8a29e18fbe58b36363a74": 309.65452,
         "0x0991d02f28a5283338e9591cbf7de2eb25da46cd": 280,
         "0xd4da14dabe00acfe3e22b0e93a76f97e7f0aac77": 175.413487
       }
@@ -382,7 +382,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x6b175474e89094c44da98b954eedeac495271d0f",
-      "totalSupply": 110942713.23353985,
+      "totalSupply": 110951950.73718481,
       "owners": {
         "0x0c903235c380a717d970bbf91f4dd5780fd68ceb": 11654879.646421902,
         "0x3b9b7c90dd6d2dab5d0dc23f0eb516068ae2bbf8": 10000000,
@@ -413,7 +413,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
-      "totalSupply": 5762522.7404,
+      "totalSupply": 5792371.571098,
       "owners": {
         "0xfeb016d0d14ac0fa6d69199608b0776d007203b2": 3719696.947195,
         "0x5bb2719f3282ec4ea21dc2d8d790c9ea6581f3d7": 808172.210236,
@@ -428,9 +428,9 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-      "totalSupply": 111.09172506,
+      "totalSupply": 119.50802216,
       "owners": {
-        "0xb213531aa8113f455c626a305feaef82da605e08": 109.73835158
+        "0xb213531aa8113f455c626a305feaef82da605e08": 118.15464864
       }
     },
     "AAVE_V3:1:0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
@@ -438,24 +438,21 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
-      "totalSupply": 1153702.2121516627,
+      "totalSupply": 1118260.0190463115,
       "owners": {
         "0xd848f54280f8fe8661b796e3bb8d8922c87af452": 165335.5401951866,
         "0x893aa69fbaa1ee81b536f0fbe3a3453e86290080": 158863.2967212248,
-        "0x9600a48ed0f931d0c422d574e3275a90d8b22745": 43572.86444801005,
+        "0x9600a48ed0f931d0c422d574e3275a90d8b22745": 44402.4070546618,
         "0xe84a061897afc2e7ff5fb7e3686717c528617487": 42719.159614029406,
         "0xf20b338752976878754518183873602902360704": 39890.00006866397,
         "0x96f49d0e9724dfd8780fa667ac37a993f005cb94": 21148.017859515225,
         "0xcdfa7efe670869c6b6be4375654e0b206ef49c89": 21137.23861420101,
         "0x9d6c8a347cac83811a107f0dc749f31d21f76f75": 20000,
-        "0xed0c6079229e2d407672a117c22b62064f4a4312": 20000,
         "0x54b338e6cfd605dad2264b96b0a730fb2bdca9e4": 17761.607096772233,
         "0xfcba81c19b20d2f2d7cea6e10647803ede7697c0": 17320.32074595492,
         "0xf42bcfd3dd5fcdd984d24fd2787383195c7f2b51": 15956.00000000328,
-        "0xb8a451107a9f87fde481d4d686247d6e43ed715e": 14150.56966315747,
         "0x04b35d8eb17729b2c4a4224d07727e2f71283b73": 14124.017240319372,
-        "0x0ea129c1bdb8f8aba308bec6214357988dbc3ff2": 13695.229714917761,
-        "0x8e085e7b35f9c4b069317e84b800e59ae93bda37": 13400.0000004,
+        "0x8e085e7b35f9c4b069317e84b800e59ae93bda37": 12800.0000004,
         "0x0a0fa2b02ae73bd9eb4c1e086458099eca42476e": 12141.058862018483,
         "0x9332d0ce5d45184515e0ea85bf9f4af09cbf10af": 12000.392198138743
       }
@@ -465,14 +462,14 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-      "totalSupply": 965713.0385662663,
+      "totalSupply": 967539.4673991463,
       "owners": {
         "0x22740deba78d5a0c24c58c740e3715ec29de1bfa": 247174.9817290692,
         "0x507b3f6d4f85c451f7914006c647391a1afb96d6": 204441.77845208312,
         "0x28a55c4b4f9615fde3cdaddf6cc01fcf2e38a6b0": 63554.946301542586,
         "0x741aa7cfb2c7bf2a1e7d4da2e3df6a56ca4131f3": 63202.241471165864,
         "0xd71f4423e097888af07e2ceac0e71b9a43f64a1f": 43000,
-        "0x70fedb8c3cddc74f238dab098abf956a17936f39": 31284.739390907573,
+        "0x70fedb8c3cddc74f238dab098abf956a17936f39": 31907.133692742613,
         "0x54b338e6cfd605dad2264b96b0a730fb2bdca9e4": 24058.791694231997,
         "0xb7fb2b774eb5e2dad9c060fb367acbdc7fa7099b": 16602.879964353117,
         "0x3a3693c90dac7aea35304cb6a67b90b8e376c8b8": 12830,
@@ -486,14 +483,13 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x8236a87084f8b84306f72007f36f2618a5634494",
-      "totalSupply": 1191.34555844,
+      "totalSupply": 1159.03850084,
       "owners": {
         "0x9d8f9295268674332a108ed7d2f537413fc8b9ea": 594.17818239,
         "0x0f9f4bb12f766370bded83c5a12d94a5cb2745f9": 181.5063408,
         "0x92bea3ed7b059afaa7ac3660454e06ba3a81eb6c": 71.15698362,
         "0x8328446602cb4c3b2b4a25beca6488e947b6f54a": 54.41161213,
         "0xb81765a9c8c2b91007a9b3f431c880cfb9b997ce": 51.47985233,
-        "0xb5c98c0d2861d39c538aff4e87cee946ffa1adf4": 32.3070576,
         "0xbdfa4f4492dd7b7cf211209c4791af8d52bf5c50": 31.84568083,
         "0xaa6a99026af49b583ea5cb54b883c0ba33e8b3a0": 29.26798457,
         "0x7763ee53c33bce0f68066ff19781ba5d2e117db6": 24.22241244,
@@ -508,7 +504,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
-      "totalSupply": 1959308.165360062,
+      "totalSupply": 1958486.9952550377,
       "owners": {
         "0xb667477d0c62cb960c7d08f60e3f89c65d2c193d": 606148.7165432833,
         "0x165583caf7a78aa9641f961148395c1a291f6070": 379479.3611870794,
@@ -604,7 +600,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0x9d39a5de30e57443bff2a8307a4256c8797a3497",
-      "totalSupply": 215000000,
+      "totalSupply": 214989339.6914901,
       "owners": {
         "0x902fba36ca71b8ff947cb1a0fae9b3a4f586eb38": 78037910.00401138,
         "0xa711a3a64f2b2d7e05dc3f564d3862d7499c6d69": 53570000,
@@ -670,18 +666,18 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "totalSupply": 2940330981.713614,
+      "totalSupply": 2906117998.75875,
       "owners": {
         "0x176f3dab24a159341c0509bb36b833e7fdd0a132": 397076953.382952,
         "0xd00e0079b8cab524f3fa20ea879a7736e512a5fc": 328386067.259218,
-        "0x331601031b6781531c3dc20e15c4c11814ae02d5": 189425979.963091,
+        "0x331601031b6781531c3dc20e15c4c11814ae02d5": 190018919.561343,
         "0x7055b17a1b911b6b971172c01ff0cc27881aea94": 120341366.580187,
-        "0xb8734a14fbd4aa2d44e6aa830405ffc861ba313c": 70000016.053483,
+        "0xd4fa2d31b7968e448877f69a96de69f5de8cd23e": 64525157.295625,
         "0x50b42514389f25e1f471c8f03f6f5954df0204b0": 64311691.626138,
-        "0xd4fa2d31b7968e448877f69a96de69f5de8cd23e": 63198321.173016,
-        "0xd2011d314acaa68e5401e7f5aec3be6d2c574dcf": 51725811.327529,
+        "0xd2011d314acaa68e5401e7f5aec3be6d2c574dcf": 53262803.618384,
         "0x72132bf09a9ee6517f3f1d997b4b3cd2115e5991": 42609232.659833,
-        "0x5a297e77ab31f86379c73132dfa74546147605cb": 38890460.055224
+        "0x5a297e77ab31f86379c73132dfa74546147605cb": 38890460.055224,
+        "0xb8734a14fbd4aa2d44e6aa830405ffc861ba313c": 30015888.64736
       }
     },
     "AAVE_V3:1:0xa1290d69c65a6fe4df752f95823fae25cb99e5a7": {
@@ -831,14 +827,14 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xbe9895146f7af43049ca1c1ae358b0541ea49704",
-      "totalSupply": 4943.572912095469,
+      "totalSupply": 4904.801583518482,
       "owners": {
         "0xca686974913389d42f3c5f61010503daccdb487a": 1535.0793425086988,
         "0xac6e39cf80d1d4ddf3aa8f94c320110f614c65ff": 548.32232606,
         "0x0d40d9578e1d86abdaf7ea02d0c53d53cba320bd": 410.7781091689842,
         "0xa928e40011d5991f9ea478c7532807caf94d6859": 342.6926251612382,
         "0xf3b7cc70ee5ff4a767a51f7b7e05dfd104e52421": 320.1194479243583,
-        "0x9113b77b92f86c5add4729294b04c058b0626d0e": 288.9687528115882,
+        "0x9113b77b92f86c5add4729294b04c058b0626d0e": 258.96877163942435,
         "0x5e0ebff38a56c2fc6fd470a98267ef8f2b6005b9": 223.14690473471717,
         "0xb497070466dc15fa6420b4781bb0352257146495": 133.96950073,
         "0xd50cd861034c156d002612ad5451f3d2962f8cc1": 120.21607371576376,
@@ -886,7 +882,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-      "totalSupply": 2242482.5941078793,
+      "totalSupply": 2241347.310218969,
       "owners": {
         "0x741aa7cfb2c7bf2a1e7d4da2e3df6a56ca4131f3": 154995.2047857619,
         "0x28a55c4b4f9615fde3cdaddf6cc01fcf2e38a6b0": 119053.80309272869,
@@ -906,7 +902,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xc139190f447e929f090edeb554d95abb8b18ac1c",
-      "totalSupply": 10437847.87508083,
+      "totalSupply": 10438294.578941163,
       "owners": {
         "0xfeb016d0d14ac0fa6d69199608b0776d007203b2": 10022902.878468452,
         "0x78e99ed484605ba66ca9804b0b6fe700242c85bc": 188964.00503920228
@@ -961,7 +957,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "totalSupply": 28123.09814337,
+      "totalSupply": 28206.5012443,
       "owners": {
         "0x7cd0b7ed790f626ef1bd42db63b5ebeb5970c912": 12829.34483267,
         "0xabdbbd00fad79b257e7313b398a1ea10d9eef8d6": 5958.1866131,
@@ -969,8 +965,8 @@
         "0x219de81f5d9b30f4759459c81c3cf47abaa0ded1": 721.67479684,
         "0x855904de035c9d86a301af364159e7237b2536c0": 650.02674741,
         "0xb561b1e79e448bc3a7ac4dc377eeecbc99505f60": 589.99999999,
+        "0xb213531aa8113f455c626a305feaef82da605e08": 540.60329617,
         "0x834bd54eae7edd442637375b9be9ba2a9ad28389": 523.63893299,
-        "0xb213531aa8113f455c626a305feaef82da605e08": 500.24065336,
         "0x1cebd13797636b94c5cad7108cebe42d2fce7732": 292.14998246
       }
     },
@@ -979,13 +975,12 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
-      "totalSupply": 1297188.0333689437,
+      "totalSupply": 1265425.8720904475,
       "owners": {
         "0xf0bb20865277abd641a307ece5ee04e79073416c": 424796.3438739231,
         "0x9600a48ed0f931d0c422d574e3275a90d8b22745": 269604.29774394096,
         "0xf34d97c680803358a468e3c56337defaf85ca6da": 133434.12735127832,
         "0x4f87de7d21aef48090958f7342e1f69dff790545": 67704.3945579883,
-        "0x4eaf426cf0f4cfdeb1ca1e36024c28b5d26f5b09": 30000,
         "0x7ee29373f075ee1d83b1b93b4fe94ae242df5178": 29697.3042484905,
         "0x7f6d23e436099ec78a73c430b16782b0d68585bd": 26087.755731749534,
         "0x0a42b2f3a0d54157dbd7cc346335a4f1909fc02c": 25365.742246309805,
@@ -993,7 +988,8 @@
         "0x99e7a28793de26a45db79dcd142e926e5d6ebd4f": 16762.47922362958,
         "0x2e15d7aa0650de1009710fdd45c3468d75ae1392": 16001.373039213584,
         "0x5efb1c0ba60ee295056c6ee112491584c31d2a33": 15675.41331737919,
-        "0xd1a2d9df5db842da2ee81075fa441602b2352915": 15110.440451577766
+        "0xd1a2d9df5db842da2ee81075fa441602b2352915": 15110.440451577766,
+        "0xe84a061897afc2e7ff5fb7e3686717c528617487": 12750.69086958486
       }
     },
     "AAVE_V3:1:0xd11c452fc99cf405034ee446803b6f6c1f6d5ed8": {
@@ -1062,13 +1058,12 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-      "totalSupply": 2465893122.508972,
+      "totalSupply": 2414591873.972868,
       "owners": {
-        "0x4d431856295413906075dd40266d83624e09c672": 149268252.953064,
+        "0x4d431856295413906075dd40266d83624e09c672": 150629308.014711,
         "0xca7fbeb797927ad0fc5357cacae9e60b25308e79": 118176321.174469,
-        "0x7bc3485026ac48b6cf9baf0a377477fff5703af8": 94570398.698156,
-        "0xb8734a14fbd4aa2d44e6aa830405ffc861ba313c": 74659799.331569,
-        "0x02a67acf0e4b892a1fe39c969f070ee7c5d9fb3f": 57824450.080135,
+        "0x7bc3485026ac48b6cf9baf0a377477fff5703af8": 94576619.18646,
+        "0x02a67acf0e4b892a1fe39c969f070ee7c5d9fb3f": 58054827.767349,
         "0xb0fd2be29ed52fc0420070638da4075d88d94f48": 51471351.241552,
         "0xf016e1d45ef23bdd414e7a2e4d46e1b34577b508": 51335832.021886,
         "0x34e33df4fedbb47995fded23bc1dbbc76a2347b9": 50000291.50517,
@@ -1084,9 +1079,10 @@
         "0x157c7c9c3231e33f2575fd4cf6276779423b4348": 27394007.118093,
         "0xa25f867e93345275a303a5069e5acabb9cb7fc24": 27389770.218028,
         "0x53199c5f36f8aad97dd29690270455f4cbf17a35": 26875639.524017,
+        "0x78a1fdcc5d2c49f42959c9e062b1118d00545b39": 26496295.077608,
         "0xaff82fd3915f04046e4f1c3ba42778a99bf0ad33": 26486749.467631,
         "0xfebf3d13f88b613441b85519a7101df0b6b41c89": 25001747.787471,
-        "0x78a1fdcc5d2c49f42959c9e062b1118d00545b39": 24955993.79867
+        "0xb8734a14fbd4aa2d44e6aa830405ffc861ba313c": 24664571.585039
       }
     },
     "AAVE_V3:1:0xdc035d45d973e3ec169d2276ddab16f1e407384f": {
@@ -1094,12 +1090,12 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
-      "totalSupply": 4537619.796791311,
+      "totalSupply": 4537595.863844221,
       "owners": {
         "0xbe75e27b264faf5fe4bee09085ff6274de0b868a": 1399089.4028908426,
         "0x5f7e0e573ba403915e3dc934d71f6c8ebe2250f6": 470699.6138038549,
         "0x1d194c6ac9d5459f3a17afcd572fdfad65d21ca4": 380250.97113189974,
-        "0xac140648435d03f784879cd789130f22ef588fcd": 331439.17745063873,
+        "0xac140648435d03f784879cd789130f22ef588fcd": 331445.6454781596,
         "0x667d7f5117e7d188da324d62ed136e5b400224d8": 301500.15362010617,
         "0xc157abf5c87beaa5d664bae8fb08e726c3ebde32": 209704.2273605266,
         "0x8a4fa914ee03366a7e64978e0a244dfd8eaa5386": 200319.48023457476,
@@ -1134,10 +1130,9 @@
       "lenderKey": "AAVE_V3",
       "chainId": "1",
       "underlying": "0xe343167631d89b6ffc58b88d6b7fb0228795491d",
-      "totalSupply": 1777117.13899,
+      "totalSupply": 1500283.657766,
       "owners": {
         "0x8410144888471d88dd5f42eda2540fc5d2621c67": 499650.006456,
-        "0x515c475400859e50f15b57adfa8503821fd794b9": 304875.009999,
         "0x1c35fd064a2e85e3bd50a13f91d447f898463108": 191024.96028,
         "0x4ed0e6fc7d6019b52ea470c129262c5db67cfced": 109749.118105,
         "0xeb0a741ed98174d52d78b3bbe8655de4ad7a9f31": 100161.614015,
@@ -1147,7 +1142,10 @@
         "0x173cb850f220e9084bd7080cc5c585eeb0aee7d2": 38939.843692,
         "0x4b4c6c44c5dfebf1e8f1c01c4940776f54746867": 29999.999999,
         "0xc134d379cfe032322154fe34e95ee40ced67166f": 29773.061951,
-        "0xdfff5a57d10b5a37f5f365dd1d6cdfcd9a16626a": 23771.313166
+        "0xdfff5a57d10b5a37f5f365dd1d6cdfcd9a16626a": 23771.313166,
+        "0x9c68a6315c76746de52c39147883b8406b514eec": 19999.999999,
+        "0x6f73896247d7703c71ab96860cc110ec1cbc764c": 16340.531149,
+        "0xe3dd9023d6c6630c5c4050b465e6135bb9da69a1": 16000
       }
     },
     "AAVE_V3:1:0xe6a934089bbee34f832060ce98848359883749b3": {
@@ -1230,7 +1228,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x03b54a6e9a984069379fae1a4fc4dbae93b3bccd",
-      "totalSupply": 3300.87737192775,
+      "totalSupply": 3300.65737192775,
       "owners": {
         "0xb4c11a955979685c89c9abb032856dc23dedf80b": 887.5583299963268,
         "0xa02f498e5102552ee27a2f10caa5104adbab03f9": 868.8823228185519,
@@ -1247,7 +1245,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x0b3f868e0be5597d5db7feb59e1cadbb0fdda50a",
-      "totalSupply": 84362.92961434856,
+      "totalSupply": 84475.66767422347,
       "owners": {
         "0x29a01a16dee55622578e44b4dc4f0f7a305f1732": 23770.226618443354,
         "0xe8599f3cc5d38a9ad6f3684cd5cea72f10dbc383": 16075.513948528618,
@@ -1264,7 +1262,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
-      "totalSupply": 43824142.247568056,
+      "totalSupply": 43944405.31804831,
       "owners": {
         "0x3a5a536d707658b44b2003935427f6aa23b79ef2": 5084100.188535695,
         "0x7669e961f96004b43e65c913949feabc7d8c75af": 3308899.2937103603,
@@ -1287,7 +1285,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x172370d5cd63279efa6d502dab29171933a610af",
-      "totalSupply": 44459.504022353365,
+      "totalSupply": 44462.592654484055,
       "owners": {
         "0x2ada1bf4a2ad7ac97d52e7c42b2ebeba8c7a743d": 10145.26009119684,
         "0x3e147c90771bcd9250d57b73381655359e1581b1": 3153.4210091136156,
@@ -1313,7 +1311,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
-      "totalSupply": 808.00836114,
+      "totalSupply": 807.96627279,
       "owners": {
         "0xf707c815f64b506b8bd45fc133e87025145f4c42": 83.90475242,
         "0x03b99c3d4ea494551b8c02709b006a0b71fefcad": 43.54729225,
@@ -1330,7 +1328,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
-      "totalSupply": 2986240.713426,
+      "totalSupply": 2985892.319859,
       "owners": {
         "0xb29cd9c87a624b940335d6d5e1d4aadf7d95beec": 1229031.132042,
         "0xaac957a8264124d93d42ede793356e49d0ef5c88": 139468.227424,
@@ -1349,7 +1347,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x385eeac5cb85a38a9a07a70c73e0a3271cfb54a7",
-      "totalSupply": 697233.1954222589,
+      "totalSupply": 697233.5797151127,
       "owners": {
         "0x73958d46b7aa2bc94926d8a215fa560a5cdca3ea": 571642.0007447845,
         "0x3a25e701517e713e99818a169a39339fc3eae9d2": 100284.80601511431
@@ -1387,7 +1385,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
-      "totalSupply": 22745556.529748,
+      "totalSupply": 22690990.177759,
       "owners": {
         "0xbbdbc34bf468592e249ed95d90c842b673c84ca6": 5868174.626032,
         "0x24a2535c39242c11fe99fd8b690bf81ab23d9576": 688744.020105,
@@ -1417,7 +1415,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x53e0bca35ec356bd5dddfebbd1fc0fd03fabad39",
-      "totalSupply": 125119.76378470428,
+      "totalSupply": 125090.04119253544,
       "owners": {
         "0x3cd99bb898f5afecac18ad1bfd8e7db86c3aa202": 5035.151527993094,
         "0x3d1de687adef73ad0cd4a38ff44e2986674f8c1d": 4046.0046571683824,
@@ -1448,7 +1446,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
-      "totalSupply": 11920.010574282589,
+      "totalSupply": 11917.10366358104,
       "owners": {
         "0xd3b5a874b3376d12fea0690db391ac6e167156ed": 2026.457812982966,
         "0x6024d1a32468a532f5c6cb2f0472574158c2cbc9": 1310.03644239511,
@@ -1483,7 +1481,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x8f3cf7ad23cd3cadbd9735aff958023239c6a063",
-      "totalSupply": 3418742.3795403116,
+      "totalSupply": 3363286.6649035313,
       "owners": {
         "0xd5e639f09043b42c75c45c66ee0fc2130a8afd7d": 489413.52972793335,
         "0xec06b39970a99b141fcbb70ad6458bbf199ead0f": 220276.50113945705,
@@ -1496,7 +1494,6 @@
         "0x77b0dcf2d4defc1f2ab5431ab59fe7b46dc0ef6d": 59315.63129177449,
         "0x1c789d35a244a56283f06c8dfacfde8731292550": 52428.636119004295,
         "0x6f00d4137e05fd321b3d6d0aadf1f77c58d15a21": 50821.712288280556,
-        "0x9ff3b936d9c1df1c41101e0ec0f12a7d0fea1260": 50000.994191166166,
         "0x9164d6251fef8c05cc68abe9b8e2cd95ee735af9": 49860,
         "0x6420137331742cf6855f11d24b2940d4981d94b4": 49408.61988121634,
         "0xcc1c812774a28820e364dbcccd205c2167e56cd9": 48326.39244357451,
@@ -1513,7 +1510,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0x9a71012b13ca4d3d0cdc72a177df3ef03b0e76a3",
-      "totalSupply": 12706.953100439187,
+      "totalSupply": 12805.770595178514,
       "owners": {
         "0x4f7a9b9329f140c0027d58678a98a7863a89dfbf": 1934.4060492581468,
         "0xd6f2330a71112d9722436c54195e2fd353c574db": 1603.738275787546,
@@ -1547,13 +1544,13 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
-      "totalSupply": 25996120.604271,
+      "totalSupply": 26955904.225271,
       "owners": {
         "0x03441c89e7b751bb570f9dc8c92702b127c52c51": 4997466.626191,
+        "0xba4eee20f434bc3908a0b18da496348657133a7e": 1757909.24324,
         "0xe1e368ba19014ce62bf6be2e260e72cc06db9a76": 1673457.578205,
         "0x74fed02787a803382403f19db34b0231aef8cd8e": 1610000.063784,
         "0x8dc2bb4fa61c4cad83aa8dad0797d0d5d5d582d7": 1499999.412243,
-        "0xba4eee20f434bc3908a0b18da496348657133a7e": 731720.138418,
         "0x4c12e6d788645d0267f2bbfb9d41fa4dac6d7ac1": 594649.615876,
         "0xce0bede44cd3e20cab27ad61892364db36605ff8": 466527.749262,
         "0x864a40b14f1cff1f73359bc561e0f913dca7178f": 393237.704056
@@ -1564,7 +1561,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "137",
       "underlying": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
-      "totalSupply": 18423.206150047947,
+      "totalSupply": 18344.99082292734,
       "owners": {
         "0x975779102b2a82384f872ee759801db5204ce331": 5586.598794802898,
         "0x3a25e701517e713e99818a169a39339fc3eae9d2": 2777.0737578068383,
@@ -1678,7 +1675,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
-      "totalSupply": 3779.61296393,
+      "totalSupply": 3780.53109358,
       "owners": {
         "0x2d8873c5270c64c66e831e1e359f88f9e81a91fd": 139.36214493,
         "0x6ce9a5566659d208267d64a8dc0eff76c008d576": 94.51826851,
@@ -1694,14 +1691,14 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x35751007a407ca6feffe80b3cb397736d2cf4dbe",
-      "totalSupply": 33654.082867514844,
+      "totalSupply": 33628.883014422696,
       "owners": {
         "0x2a952080a59f6fa92af187fbb28dee0d62a8d4ea": 13495.402447096309,
         "0x3ee505ba316879d246a8fd2b3d7ee63b51b44fab": 7517.129799834544,
         "0x96c9487af21d18ac5f4c841af44a011968445709": 2947.7656708846516,
         "0x3f60008dfd0efc03f476d9b489d6c5b13b3ebf2c": 1317.8167385790184,
         "0x139c238d822a7132557727be6d442d4476e797f0": 1256.8695088524787,
-        "0xdd647ce113505b34c62412d2a804ce1bfbcfc737": 841.6798890402486,
+        "0xdd647ce113505b34c62412d2a804ce1bfbcfc737": 859.715790418384,
         "0xba482cae263659b3226c919b9229a27c76217d7d": 611.7973378455004,
         "0x9087f0ef2a79f67171bfde8ef38418180338aad7": 462.6086032400761,
         "0xbfc1a8bce35e8f2ed841e8de1acb3b79a8a7ef36": 365.90317878243684,
@@ -1738,7 +1735,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x5979d7b546e38e414f7e9822514be443a4800529",
-      "totalSupply": 21947.167851412803,
+      "totalSupply": 21934.032195825937,
       "owners": {
         "0xfb1898bb5955fdd11704e397104c6a0e0725eb17": 6036.861038947685,
         "0x989b96317735d70a7762bf96c034b203713aae18": 1900.246706026611,
@@ -1750,7 +1747,7 @@
         "0x3ee505ba316879d246a8fd2b3d7ee63b51b44fab": 438.4238992491329,
         "0x487d37eb22656b5a0d983f37f6cdd75a299d0a8f": 426.92720512861945,
         "0x1de5366615bceb1bdb7274536bf3fc9f06aa9c2c": 369.85983339439895,
-        "0xe1e8914d69f7d4f93ce510e910939aa643f2b191": 357.86941039279645,
+        "0xe1e8914d69f7d4f93ce510e910939aa643f2b191": 345.8694104070114,
         "0x192bdd30d272aabc2b1c3c719c518f0f2d10cc60": 313.8923113104518,
         "0x1c70276745625528ac17e30ad511608a7d862003": 300.00000001234645,
         "0xec8abfd5cce0198914d76c733b5a0763a88da24f": 275.72720349925066,
@@ -1785,7 +1782,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x7dff72693f6a4149b17e7c6314655f6a9f7c8b33",
-      "totalSupply": 412333.4047105993,
+      "totalSupply": 412384.84665482346,
       "owners": {
         "0xdf2609ec3d2e07a79d2e25e52960e75250bd9aaa": 1799986.9760107154,
         "0xf0346594f2f4fe1959e32ec7178a156d9f447a8d": 256007.90316816457,
@@ -1833,7 +1830,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
-      "totalSupply": 100634.8515188558,
+      "totalSupply": 100570.28878027092,
       "owners": {
         "0xb7fb2b774eb5e2dad9c060fb367acbdc7fa7099b": 7022.24930424896,
         "0xfdab4d4fd0f6fbe4033955faad0e9dd00ec00407": 2771.738297881758,
@@ -1847,7 +1844,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-      "totalSupply": 18716181.637671877,
+      "totalSupply": 18709265.18415927,
       "owners": {
         "0xfee0073324661fdb7d8f428a3e529f5a544c82d8": 946815.3981204885,
         "0x95512255f94fe09063c60e2dee6cdb38d608f386": 928719.5336942921,
@@ -1866,7 +1863,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0x93b346b6bc2548da6a1e7d98e9a421b42541425b",
-      "totalSupply": 44451.387864938406,
+      "totalSupply": 44617.6063175279,
       "owners": {
         "0x8ad15574a87e30061f24977faaa2d99bc45a3169": 21955.66353206712,
         "0x3ce6e8ce06d8aca4b860904c477f0a126edff7d2": 6987.258995785452,
@@ -1882,10 +1879,12 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
-      "totalSupply": 144329919.642458,
+      "totalSupply": 166029829.417013,
       "owners": {
-        "0x7f6501d3b98ee91f9b9535e4b0ac710fb0f9e0bc": 20654273.682611,
+        "0x7f6501d3b98ee91f9b9535e4b0ac710fb0f9e0bc": 25030591.178615,
         "0x93904eec579e5bf7a57c2dd4afbea0f1c3e6a1d1": 19919285.508211,
+        "0xc617388f5c19a56044b3121021ccd68621884607": 8139546.94122,
+        "0x7273e009300434fc73495b0e9c72c6df0d515ca3": 7591772.353918,
         "0x39ea162eb503696a9612eae333e945ca9519dc0b": 5798169.027142,
         "0xd620aadabaa20d2af700853c4504028cba7c3333": 2850697.769741,
         "0x4442ce2fc5e2f2a2d2732075fdcdc277a521a637": 2699541.999999,
@@ -1896,8 +1895,7 @@
         "0x9a4d1281fac23fb74d0f8e174d848fa139b5f837": 1939249.554756,
         "0x98730e5a4551156f23c0153aab8f964e672f7635": 1826677.245885,
         "0xfdab4d4fd0f6fbe4033955faad0e9dd00ec00407": 1800000.000101,
-        "0x6984484b006ff7cc18917c376e3348744806770e": 1698672.301587,
-        "0x8afc00103524cb274757f39659bd1acc4be6719b": 1496171.437239
+        "0x6984484b006ff7cc18917c376e3348744806770e": 1698672.301587
       }
     },
     "AAVE_V3:42161:0xba5ddd1f9d7f570dc94a51479a000e3bce967196": {
@@ -1905,7 +1903,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xba5ddd1f9d7f570dc94a51479a000e3bce967196",
-      "totalSupply": 10958.767492862227,
+      "totalSupply": 10943.02012639604,
       "owners": {
         "0xb94f4241ef285d3f640562bec08801487a0b15b6": 863.3752408223457,
         "0x1de5366615bceb1bdb7274536bf3fc9f06aa9c2c": 486.969532,
@@ -1947,7 +1945,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
-      "totalSupply": 2161249.3892683517,
+      "totalSupply": 2161433.3049786263,
       "owners": {
         "0x96d6c438c704a2de8cdce435803a10d329b72e68": 808000.8398536936,
         "0xeae09a0b6840c067b2796a75c46d5a5de91af97e": 200079.35817701567,
@@ -1968,7 +1966,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xec70dcb4a1efa46b8f2d97c310c9c4790ba5ffa8",
-      "totalSupply": 650.3426241981704,
+      "totalSupply": 644.6217376314005,
       "owners": {
         "0xe7e36f6c04b865bc7522817016a23028630153b5": 124.94870300733042,
         "0xfd37cd24ae0d604bbb8a51d06be83de4d4cbf4ba": 69.35216438607907,
@@ -2001,7 +1999,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
-      "totalSupply": 243084.9284073638,
+      "totalSupply": 242856.1064854248,
       "owners": {
         "0xf9eaa198807d5b42314c307a5f0dc22f206dc621": 17282.23377877597,
         "0x6585c713c2768512140f1a8a5acb60b176a0db9e": 14971.599343402175,
@@ -2027,19 +2025,19 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
-      "totalSupply": 37936805.401707,
+      "totalSupply": 41733320.338905,
       "owners": {
         "0x9c89f595f5515609ad61f6fda94beff85ae6600e": 8144071.513891,
+        "0xa6d12574efb239fc1d2099732bd8b5dc6306897f": 3747586.57493,
         "0x2b2932b9831288a77ee79d8208f4e47ef21d888a": 1667209.655832,
         "0x627d83dfec9a60f66a4bb0b851a39c263c20be9c": 1264388.914146,
-        "0x15dcc1978f68c5e0d7a298a65fcc879e2d673d43": 1237857.068231,
+        "0x15dcc1978f68c5e0d7a298a65fcc879e2d673d43": 1241628.575286,
         "0xe31fe001c3efd20e6c9119eb4f9e819af3b25dc7": 887927.383887,
         "0x37aa183e0c223c2344ac4aad2af19843fbec24bd": 632352.604776,
         "0xd91e60713ae4f7f8fba3b4165761173ae991c736": 608590.774202,
         "0xcf4523ec3773090615e58b688d94d559506b35b6": 557325.133977,
         "0x2db0c4c119566b0db111cbe63ea97fa2e42a0e56": 506602.286196,
-        "0xcab22705ea7acb3a29bbe7ca0ef9af50b39f6999": 500000.879568,
-        "0x7bfbe1bab49492c7c04fce301678c86550b5f049": 397160.43474
+        "0xcab22705ea7acb3a29bbe7ca0ef9af50b39f6999": 500000.879568
       }
     },
     "AAVE_V3:42161:0xff970a61a04b1ca14834a43f5de4533ebddb5cc8": {
@@ -2047,7 +2045,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "42161",
       "underlying": "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8",
-      "totalSupply": 840720.181718,
+      "totalSupply": 840723.298496,
       "owners": {
         "0xa5fa00057d3b530b3cf0b30c4a3d6ee24cd0944c": 137551.74211,
         "0xd0e8e096d70b8cbb704e972df7a82e536f74fb8c": 86770.675225,
@@ -2075,7 +2073,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
-      "totalSupply": 118562.126251,
+      "totalSupply": 118585.47987,
       "owners": {
         "0xb3b7dc33e030dff3a68e32579cc159b566c4fea6": 500000,
         "0x1144b478e4797b3d201c15edf0e2b5145efcf549": 185741.355259,
@@ -2113,7 +2111,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
-      "totalSupply": 1141.40145939,
+      "totalSupply": 1141.21054768,
       "owners": {
         "0x89f41b5a5f30053e2cdc731c0a28509a007c2ea0": 81.34565882,
         "0x217f622af9358c434e262a16365ef25afa39d717": 35.83475016,
@@ -2152,7 +2150,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x2b2c81e08f1af8835a78bb2a90ae924ace0ea4be",
-      "totalSupply": 5841266.471942331,
+      "totalSupply": 5840642.601917981,
       "owners": {
         "0xaf63ae8b29b4a48e28b9892f019187d88f69923c": 1643797.2981680932,
         "0x568bf0d3d0ef982b8f4978bea05d287dd47a15bb": 586238.1594595221,
@@ -2179,7 +2177,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
-      "totalSupply": 8183.85442747664,
+      "totalSupply": 8180.5587182183235,
       "owners": {
         "0x9cc63fd864e7ff6b839602854a5f7abcacb5a31d": 1203.844393335847,
         "0x60b5e7cbd7c51aa474c5350392b6d6404e348280": 376.9988175475937,
@@ -2204,7 +2202,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x50b7545627a5162f82a992c33b87adc75187b218",
-      "totalSupply": 38.53653084,
+      "totalSupply": 38.53660627,
       "owners": {
         "0x861fa5bbc70c0211f4a99e0db90044690b1297f2": 13.47024619,
         "0xe6163c56b77e22ba39653b9bb46abc9d9ed6c45b": 9.9900544,
@@ -2223,7 +2221,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x5947bb275c521040051d82396192181b413227a3",
-      "totalSupply": 65812.84380970722,
+      "totalSupply": 65812.85238753015,
       "owners": {
         "0xfa36b06e5198f07fc1f57b8424273c41390628e4": 32103.938637221403,
         "0x453940ae05c453d24b0d7140f24e34f931336681": 8740.683919316267,
@@ -2274,7 +2272,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x63a72806098bd3d9520cc43356dd78afe5d386d9",
-      "totalSupply": 692.6096104490049,
+      "totalSupply": 692.6095248571336,
       "owners": {
         "0xab93c23d7892dc0790b84d2a1ee609cc8827ad1c": 108.15504487129637,
         "0xaba2c374edd4f1babc5349cebbc68dc295527730": 51.69979481452839,
@@ -2319,7 +2317,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
-      "totalSupply": 22396929.554834,
+      "totalSupply": 22384696.186799,
       "owners": {
         "0xba7946e3aeffe2145e68cd227f113e0038d43d9b": 8642896.534153,
         "0x26d2e5bd1a418aff98523a70ec4d12cb370cdd85": 2100000,
@@ -2349,7 +2347,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
-      "totalSupply": 14737515.984411892,
+      "totalSupply": 14737545.893432615,
       "owners": {
         "0xaf63ae8b29b4a48e28b9892f019187d88f69923c": 7907800.102939744,
         "0x8acf69caf2e91bfd7666a529a63a8cf7b6187ae7": 4092180.5351662906,
@@ -2363,17 +2361,18 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
-      "totalSupply": 53128947.712622,
+      "totalSupply": 53130913.707103,
       "owners": {
         "0xad69de0ce8ab50b729d3f798d7bc9ac7b4e79267": 12109149.565139,
         "0x22a709eece6ee82293e5fcdeea7ceefdefd499cd": 8774158.572262,
         "0x2b2e894f08f1bf8c93a82297c347ebdc8717d99a": 2999999.999999,
         "0x5472ff92198e12864b248eb0e57e4932e05d4f3e": 2517169.424569,
-        "0x5e023c31e1d3dcd08a1b3e8c96f6ef8aa8fcacd1": 1823174.361933,
         "0xbd453eaa8e46045d567762d337e60368e0bf5639": 1448752.996474,
         "0x8945fc43e3b6f6bacd7eb727e04ad47887329181": 1291218.88678,
         "0xb2d3ad6e99d2a043ef77e3812461ad2d4ae3da8b": 1182220.359346,
         "0x2251deb220447828424bf3a489e1cbc24e032222": 1070399.75607,
+        "0xdf0c2f9a16a4d8c837c89c07edf1174af995002c": 1043928.80658,
+        "0x5e023c31e1d3dcd08a1b3e8c96f6ef8aa8fcacd1": 969159.779123,
         "0x7f1400ec966be8d906afcbf04b0789c6f2b475e2": 914632.557394,
         "0xb05ebe4b470c4fbc0a5f4a6293741c7985c6a016": 895406.564912,
         "0x6f6cedf82f448a6856ffd27593003e3486d81128": 798551.011824,
@@ -2389,7 +2388,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0xc891eb4cbdeff6e073e859e987815ed1505c2acd",
-      "totalSupply": 785606.162171,
+      "totalSupply": 785632.088273,
       "owners": {
         "0xbbdbc34bf468592e249ed95d90c842b673c84ca6": 384059.874379,
         "0x4c713f28abbd22f5701c05915bb7b4c58b7be40e": 51387.050054,
@@ -2433,7 +2432,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0xd586e7f844cea2f87f50152665bcbc2c279d8d70",
-      "totalSupply": 2005511.9058074974,
+      "totalSupply": 1998727.0346023298,
       "owners": {
         "0xf887bd34d36c60b76d461b064c1fe247206f275b": 1000000.0139996209,
         "0x702f7741a77b763e691c0a35e04448f1bf1c7beb": 371423.09350296704,
@@ -2441,7 +2440,7 @@
         "0xedace78a42a5c82aa9ca4f83af0c48e6504348fb": 70888.55297704122,
         "0x00e22b85d329650e35a9d664b7c408a57820f13f": 70510.69341235884,
         "0x7f3bc8ab39ae3b93da11516c9b10400ca5b33170": 30529.80627080541,
-        "0x905acc9c58dca0a134c4e2d9201da0f7c4233c71": 27565.017982442005
+        "0x905acc9c58dca0a134c4e2d9201da0f7c4233c71": 20565.29142932766
       }
     },
     "AAVE_V3:43114:0xfc421ad3c883bf9e7c4f42de845c4e4405799e73": {
@@ -2449,7 +2448,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "43114",
       "underlying": "0xfc421ad3c883bf9e7c4f42de845c4e4405799e73",
-      "totalSupply": 558011.975621676,
+      "totalSupply": 558032.1126747406,
       "owners": {
         "0x900e8ed5b5ab000de1d37d7b9d0f149cb7188090": 90151.262755833,
         "0xca6f0ea032820ed2c2ce6b78acc2bd4cad4e621c": 52583.81768426736,
@@ -2478,7 +2477,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x04c0599ae5a44757c0af6f9ec3b93da8976c150a",
-      "totalSupply": 12471.771639396738,
+      "totalSupply": 12481.001919478935,
       "owners": {
         "0x94963b928498be7f06637c3d57ea1e74d7f73423": 2301.2000022999687,
         "0x7cc2ca053296ceeb6a865d11eb7b15d8bcbf45a0": 1986.2800643224002,
@@ -2529,10 +2528,10 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
-      "totalSupply": 58764.96067042277,
+      "totalSupply": 58967.62599749035,
       "owners": {
         "0x3e212f136244465d8e524fb658e6daa1fb0593bf": 22772.134624290047,
-        "0xe883426b4fc84a7f5cc86415cabbef43e73a4cc8": 19011.90496418022,
+        "0xe883426b4fc84a7f5cc86415cabbef43e73a4cc8": 19166.146073802465,
         "0x5900c3b72458f12967dc1bef35b92d271f5cdbc1": 7630.247542942491,
         "0x424febbbb530c51175652315d66d49afd547c30a": 1248.3112336754682,
         "0x4c1a699166cd60473040d0618c47ad82251b9d0f": 1186.0915148088227,
@@ -2545,7 +2544,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x4200000000000000000000000000000000000006",
-      "totalSupply": 103320.82568263188,
+      "totalSupply": 103145.72274472764,
       "owners": {
         "0xd1895f2019c2152fc2b9022d57f19198c4cfcabc": 12530.21225385569,
         "0xb3277d631f2cb651b3cbc5a54fccdabe69d12942": 8457.336399792885,
@@ -2563,9 +2562,9 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
-      "totalSupply": 11917112.542541,
+      "totalSupply": 11874973.052287,
       "owners": {
-        "0x98911f273c90b237d3d5fcaa3d5d70816e95543b": 6706026.803705,
+        "0x98911f273c90b237d3d5fcaa3d5d70816e95543b": 6639688.207033,
         "0x09b21c2720a99887f817c9e7586055176868c428": 1250989.20744,
         "0xe01dd42402f320f930f2d8856ea58e749785ea4f": 483143.370504,
         "0x355a12692705a72b2485d707aa0339a3055dbf85": 477715.319942,
@@ -2581,7 +2580,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x63706e401c06ac8513145b7687a14804d17f814b",
-      "totalSupply": 10054.305239826037,
+      "totalSupply": 10053.607478252598,
       "owners": {
         "0x810286e6a7f12a78f5136af6d5d339afa10a4819": 1520.0313191157072,
         "0xee33646cd4dffae7f82b7f4548df04838f562059": 365.1093765213882,
@@ -2626,9 +2625,9 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x6bb7a212910682dcfdbd5bcbb3e28fb4e8da10ee",
-      "totalSupply": 1102504.2585741612,
+      "totalSupply": 1101012.3934334337,
       "owners": {
-        "0x88b1cd4b430d95b406e382c3cdbae54697a0286e": 468485.3430686992,
+        "0x88b1cd4b430d95b406e382c3cdbae54697a0286e": 468616.38054803695,
         "0x66ac7223048037826e12cef9a848199e31aefabe": 219950.4246273557,
         "0x8e1479f59af302c1c13e66e08b356b3e33bc3412": 84543.92927301282,
         "0x1b648ade1ef219c87987cd60eba069a7faf1621f": 48783.144969986686,
@@ -2644,7 +2643,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "totalSupply": 156734140.953622,
+      "totalSupply": 155814418.373189,
       "owners": {
         "0x79ebe380b16514e2710903e175b1ab52100d8cab": 6951286.104,
         "0xac9901c74ebf6e6bd0e5e34ee84facaaae17913d": 3683198.276087,
@@ -2664,20 +2663,20 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
-      "totalSupply": 8529.941894061436,
+      "totalSupply": 8674.558590115632,
       "owners": {
         "0xb700e098e48ce189a08b63c484a06a59e2afcbe5": 1616.366436930033,
         "0xc963390569d0edff56a894f9b6f2fdd0043c83b9": 736.9472114009577,
-        "0xc4c00d8b323f37527eeda27c87412378be9f68ec": 598.1212994718401,
+        "0xc4c00d8b323f37527eeda27c87412378be9f68ec": 598.1225543152151,
         "0x9d721345722f55595aae80c119552128c503da3c": 592.9543486095425,
+        "0xefb040a93842d39d7d0f27f347500255bd758be5": 379.1983674120533,
         "0x5eaaa37b6e8fa18e473d278edc0b303e585be281": 313.9203174551324,
-        "0xefb040a93842d39d7d0f27f347500255bd758be5": 235.48677959620545,
         "0x338a5d6d7838c1d16cea57d73a9fa6daf1b7ca20": 197.7056252903223,
         "0x4c1a699166cd60473040d0618c47ad82251b9d0f": 130.12151412346205,
         "0xfda8e17f05b8de72d35806ac776e1937c1ebe511": 108.50722269957583,
         "0xaaa900e3b0b4564842c10a9751a2a117b60db1e4": 95.59921690345888,
         "0x6e6a78a4956eaa1dfbf430755bf631373c123dbb": 91.07090256687286,
-        "0xa3a1625a6d5620e7eb1a3b2964854da3f1b3d600": 88.50001853984752
+        "0xa3a1625a6d5620e7eb1a3b2964854da3f1b3d600": 90.00001853984752
       }
     },
     "AAVE_V3:8453:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf": {
@@ -2685,7 +2684,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-      "totalSupply": 3479.46942954,
+      "totalSupply": 3489.64304326,
       "owners": {
         "0xeb9d825a524076ffd235bf65088284c5dab21b87": 68.32536629,
         "0xbbdaecabb0408060cea9e01cba9742a64ad54f0b": 56.00036821,
@@ -2700,7 +2699,7 @@
       "lenderKey": "AAVE_V3",
       "chainId": "8453",
       "underlying": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
-      "totalSupply": 114209.947325,
+      "totalSupply": 114217.766378,
       "owners": {
         "0x56f6f446a3944ab802e00f58d5921cc43252b792": 43827.649095,
         "0x3688ef51dffd5d4887b116a26e52db63ab0f19a5": 4442.298703,
@@ -2758,39 +2757,39 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26661556,
-      "rpcBlock": 26661556,
+      "subgraphBlock": 26668661,
+      "rpcBlock": 26668661,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "10": {
-      "subgraphBlock": 161025087,
-      "rpcBlock": 161025087,
-      "blocksBehind": 0,
+      "subgraphBlock": 161067844,
+      "rpcBlock": 161067845,
+      "blocksBehind": 1,
       "minutesBehind": 0
     },
     "137": {
-      "subgraphBlock": 99295619,
-      "rpcBlock": 99295619,
-      "blocksBehind": 0,
+      "subgraphBlock": 99352628,
+      "rpcBlock": 99352629,
+      "blocksBehind": 1,
       "minutesBehind": 0
     },
     "8453": {
-      "subgraphBlock": 72292951,
-      "rpcBlock": 72292943,
-      "blocksBehind": 0,
+      "subgraphBlock": 72720536,
+      "rpcBlock": 72720540,
+      "blocksBehind": 4,
       "minutesBehind": 0
     },
     "42161": {
-      "subgraphBlock": 534653430,
-      "rpcBlock": 534653425,
+      "subgraphBlock": 534945133,
+      "rpcBlock": 534945131,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "43114": {
-      "subgraphBlock": 103510652,
-      "rpcBlock": 103510653,
-      "blocksBehind": 1,
+      "subgraphBlock": 103595331,
+      "rpcBlock": 103595331,
+      "blocksBehind": 0,
       "minutesBehind": 0
     }
   }

@@ -1,13 +1,13 @@
 {
   "lenderKey": "COMPOUND_V3",
-  "fetchedAt": "2026-12-23T08:36:47.693Z",
+  "fetchedAt": "2026-12-24T08:37:23.154Z",
   "markets": {
     "COMPOUND_V3_AERO:8453:0x940181a94a35a4569e4529a3cdfb74e38fd98631": {
       "marketUid": "COMPOUND_V3_AERO:8453:0x940181a94a35a4569e4529a3cdfb74e38fd98631",
       "lenderKey": "COMPOUND_V3_AERO",
       "chainId": "8453",
       "underlying": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-      "totalSupply": 239230.48643117538,
+      "totalSupply": 239236.77123139446,
       "owners": {
         "0x8dfdf1c6c69d44a48caf4970f4d0991d71a44bfd": 67988.29035909007,
         "0x2b03c480f4f7ff5a8275ddb77227889e58eda16f": 18177.566480265996,
@@ -62,7 +62,7 @@
       "lenderKey": "COMPOUND_V3_USDBC",
       "chainId": "8453",
       "underlying": "0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
-      "totalSupply": 64628.833582,
+      "totalSupply": 64629.762087,
       "owners": {
         "0xf82288e4d3acdadbd40373fb079e32b2891ee8ab": 49549.560979,
         "0xa27a5d8e64bb44d5d422f566b9de88968bc96068": 47840.449905,
@@ -105,21 +105,21 @@
       "lenderKey": "COMPOUND_V3_USDC",
       "chainId": "1",
       "underlying": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-      "totalSupply": 309387545.237823,
+      "totalSupply": 307729445.373922,
       "owners": {
         "0x7f714b13249bed8fde2ef3fbdfb18ed525544b03": 65972081.953544,
         "0xc76eea4435b4451c3ceb8e8f0e30fb2a26df6fe5": 51578402.913054,
-        "0xb9e62cb9b4ce8ec13c886fae67369da417ee2714": 19047732.784107,
+        "0xb9e62cb9b4ce8ec13c886fae67369da417ee2714": 19048316.704039,
         "0x92d421280de0ff18798be8c85f0db0f5401313ee": 7804306.579214,
         "0x495ee9bb95c4bf7973954a576dfcb0444aa376a7": 7214046.439744,
         "0x3d6eef6a92b15361697698695334e98c5db91d6b": 6939557.675672,
         "0x193be8a9d1a48a317ce873f404ce578167259d36": 6123741.898296,
         "0x27f2f159fe990ba83d57f39fd69661764bebf37a": 5650111.612348,
-        "0x2b2e894f08f1bf8c93a82297c347ebdc8717d99a": 5294998.719179,
         "0xce27283c276f4aa7a7e302b24bfea7668e264877": 5218660.616993,
         "0x1701037d4553c0cd5b4ed0c46b3a766c7d5b041f": 4661388.671992,
         "0x524e9b9b270fe4515696e50b9a81ed49a83a5dcd": 4536712.53925,
         "0xcc873aa853afbbfc0aeb98309f1795e3305a86c6": 4084514.253316,
+        "0x2b2e894f08f1bf8c93a82297c347ebdc8717d99a": 4059414.964378,
         "0x943b69b4679909ab4645c7cb43c2bbe90500c75b": 3804438.992931,
         "0xa118d7d5460ba8f52d7633ef3a94091d9a12fae7": 3786604.499118,
         "0xf9a83c051b6658077415ef077fe0732e4ca46ae4": 3642666.945442,
@@ -132,7 +132,7 @@
       "lenderKey": "COMPOUND_V3_USDC",
       "chainId": "10",
       "underlying": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
-      "totalSupply": 974000.17866,
+      "totalSupply": 990630.755847,
       "owners": {
         "0x754c4a7fef59e908222df71abcad266eca46d81a": 1777196.775155,
         "0xac376cd0ef088e33268a2e90b031ff45a27a4b92": 1477854.571387,
@@ -148,8 +148,8 @@
         "0xfdd923f0c7972e7657f4bcb8fe13a03f0b2a267d": 255733.273291,
         "0x7f48ec367af8143e27f7d87907c9cefdac32bced": 254783.67229,
         "0x1bfd06b7da5469b461d7032ebfdbdf81781ca6df": 239317.460657,
+        "0x0e6ff086b178c0a36832ec027783c3d9f135d592": 208304.890365,
         "0x35703e72cb1fdf0688f1380096642565198f2ba3": 195501.644345,
-        "0x0e6ff086b178c0a36832ec027783c3d9f135d592": 192712.263284,
         "0x3de426738441e985684082373bea817b5f6de1a2": 190880.91933,
         "0xdfcff829614e5ae6fd327cee5acc734c66b29e5c": 188404.640586,
         "0x0120d8af6a2991742c9d29287bf4c2342a0d456b": 187568.454714,
@@ -322,10 +322,7 @@
         "0xfb53d0ee9e79ecc48e407aa55bdf75788bb8481e": 10765.13677,
         "0x51d9d53b7baf754b29bd0a41ee44d49142088888": 10302.898958,
         "0x60ad3be3627bbd3dbd6473f10bb1d1721552fb46": 10004.07255,
-        "0x1a9c40d9d468d4d4031550825b44eb7131c47035": 9939.387565,
-        "0x572eef8334c35936b80c724bbb0b01336bed36bd": 9894.961052,
-        "0x53f77b2e7d9663ab5f90724eda9ccdf2d3257996": 9885.774772,
-        "0xcac6589ccda08d661584564e20d68c55f4c5948e": 9853.849818
+        "0x1a9c40d9d468d4d4031550825b44eb7131c47035": 9939.387565
       }
     },
     "COMPOUND_V3_USDC:42161:0xaf88d065e77c8cc2239327c5edb3a432268e5831": {
@@ -333,7 +330,7 @@
       "lenderKey": "COMPOUND_V3_USDC",
       "chainId": "42161",
       "underlying": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
-      "totalSupply": 14671198.165311,
+      "totalSupply": 14672915.69965,
       "owners": {
         "0x9c89f595f5515609ad61f6fda94beff85ae6600e": 6187610.513909,
         "0xeecb52ef2acac2d2dacae212252544d61cc15baf": 2846264.991593,
@@ -347,7 +344,7 @@
         "0x99bed349a141ae8088bbec2f0ee76871a7432d16": 719727.731904,
         "0x2acec587127fa178c55b6a3fdc0047aa029afcd8": 665901.891333,
         "0x8be46b25d59616e594f0a9e20147fb14c1b989d9": 644411.120196,
-        "0x81b9d776685a5758d9487b470907b8cc88cd15ce": 617354.721318,
+        "0x81b9d776685a5758d9487b470907b8cc88cd15ce": 618985.992823,
         "0xfca8820d7ccac185f66fdbee437e64288aabb0cf": 549377.676315,
         "0xe7991622def299b2ff9d227e76f9baae5d9d1c26": 548938.870444,
         "0xa5606a1e41c5af2d8680f135f244da44d4f4f623": 492847.255126,
@@ -395,7 +392,7 @@
       "lenderKey": "COMPOUND_V3_USDC",
       "chainId": "534352",
       "underlying": "0x06efdbff2a14a7c8e15944d1f4a48f9f95f663a4",
-      "totalSupply": 34236.080403,
+      "totalSupply": 34233.968656,
       "owners": {
         "0xfcbbae9be6be2b6de264643dd0ee3d9a0e2e8733": 14743.912563,
         "0x4e3cba8473d362592dc4ed59125d0172beb0e639": 14382.821885,
@@ -426,7 +423,7 @@
       "lenderKey": "COMPOUND_V3_USDC",
       "chainId": "8453",
       "underlying": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
-      "totalSupply": 4495383.60956,
+      "totalSupply": 4430227.829427,
       "owners": {
         "0x5310538e6ed133ac2a276ba467422de1aacaba66": 713376.895087,
         "0x39127265c91e355b9a5aaf3bb4f300edf1073061": 515800.541062,
@@ -474,14 +471,15 @@
         "0x8a763015ba3b3d81b85e344e9fdf47c1add3beb0": 53440.475502,
         "0x8d23c1c18485e7fa98948ac7ffcc5b2b8565b32a": 53022.885029,
         "0x64a997ace7586e6700516a08954a39b8e355b62b": 52287.122034,
-        "0x17ee97a545a23a7dae715d0e95d5dfc87fe8f386": 52160.307938,
         "0x5fd878d142f779aac5dcf450c256cc04fc10cf18": 51290.544388,
         "0x30815e6989f26e8de79d329a6544ab8f550eebcc": 48907.067356,
         "0x6f879da03a24943ec66e174fa4e4a9814aee697f": 46956.995985,
         "0xe12b05e843bc848fb316b271ed0f652886e4a097": 46751.443759,
         "0x2d50498482fe6f12af3663f385c2d528c7b2562d": 46276.583605,
         "0x99340948c8931705d6443748f092272954b9f443": 45927.736858,
-        "0xef599ebb9d03b1082d59f5b40d4439f30a12f753": 45405.631535
+        "0xef599ebb9d03b1082d59f5b40d4439f30a12f753": 45405.631535,
+        "0x5c51b52694719931919aebb2dccf7ca3447d0608": 44905.199235,
+        "0x00cc4348a7b6bae613b6f41c9f185c738c726a3a": 44591.345596
       }
     },
     "COMPOUND_V3_USDCE:137:0x2791bca1f2de4661ed88a30c99a7a9449aa84174": {
@@ -489,7 +487,7 @@
       "lenderKey": "COMPOUND_V3_USDCE",
       "chainId": "137",
       "underlying": "0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
-      "totalSupply": 1186465.602084,
+      "totalSupply": 1186363.215461,
       "owners": {
         "0x67a954ef467105f00e4a096ade324f885321abcc": 244759.606843,
         "0xaac957a8264124d93d42ede793356e49d0ef5c88": 225556.986687,
@@ -519,7 +517,7 @@
         "0x54ccb31e15f07e515279213ac3011a647c0ce25a": 27706.47489,
         "0xa6fc2037aa239c1d355af0ce499d91e310505a64": 23814.616452,
         "0x804cc33c14d804a96d9f5d0e27489e64920ed775": 22988.596342,
-        "0xb19ef8ae7528d74b747fbe16b46a394a02ccb14b": 22025.638226,
+        "0xb19ef8ae7528d74b747fbe16b46a394a02ccb14b": 22025.606205,
         "0x50d65fa8127d512f6a0e2437a5818894a3474eaf": 17580.405658,
         "0x1a1b1e9b91a0f0d59b7edf298885cd61572d2b42": 16902.249108,
         "0xd8175789725d8c4cd911f059385658ab4d9b9847": 16449.52535,
@@ -535,7 +533,7 @@
       "lenderKey": "COMPOUND_V3_USDCE",
       "chainId": "42161",
       "underlying": "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8",
-      "totalSupply": 497676.099511,
+      "totalSupply": 497686.096038,
       "owners": {
         "0x8be46b25d59616e594f0a9e20147fb14c1b989d9": 666900.801099,
         "0x73a5dea042aeb13e9e9f81246281173f3ae3b0c3": 288621.518716,
@@ -546,7 +544,7 @@
         "0x7f48ec367af8143e27f7d87907c9cefdac32bced": 92863.006935,
         "0x2de5c7620e0b3e38e11eb6d0adaa31b2306f9666": 92837.176751,
         "0x537280aab7189fc1ec0f15c755ac857e866f9c78": 90338.413061,
-        "0xbceb48625771e35420076f79ec6921e783a82442": 74118.308738,
+        "0xbceb48625771e35420076f79ec6921e783a82442": 74116.272557,
         "0x094c989f8c67761496cc06c54b9df532ff07d336": 64958.044248,
         "0x6527d164ba211d07af44ecdf5e2104c85db926c1": 44581.167187,
         "0x6ba0e834c9784c3669dfb1c32b36ec6491c7af8f": 37103.483205,
@@ -569,7 +567,7 @@
       "lenderKey": "COMPOUND_V3_USDS",
       "chainId": "1",
       "underlying": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
-      "totalSupply": 1267186.4883455108,
+      "totalSupply": 1267230.0088336188,
       "owners": {
         "0xe38b287a1200bc18c15f27a2b2c183156f62f066": 1179760.8996503055,
         "0xf97696816a052578034c268d6e5b69045f19470c": 298893.1342546753,
@@ -600,7 +598,7 @@
       "lenderKey": "COMPOUND_V3_USDT",
       "chainId": "1",
       "underlying": "0xdac17f958d2ee523a2206206994597c13d831ec7",
-      "totalSupply": 149003767.981885,
+      "totalSupply": 148216687.409687,
       "owners": {
         "0xc9da44904ad04019676319598cfbb9dabd69817e": 9038631.950184,
         "0x6d1b730aa76b613ac1e52f73f0cb70c42b50331c": 3647210.289133,
@@ -613,7 +611,7 @@
         "0x5a5e47fc0d7d4393ddcf8f72a1737b175663142d": 2715555.037722,
         "0x60d47d012b7dfc130f75ce1f245326a194b86ad7": 2468897.422099,
         "0x7ab67530b1334345363dd1f88a3fbde02f70054f": 2415037.690832,
-        "0xddbd8ce3c81f5ac41d5f1db6ab91cd2fbd144d8f": 2398233.778657,
+        "0xddbd8ce3c81f5ac41d5f1db6ab91cd2fbd144d8f": 2163304.216614,
         "0xcc0d65e83eb589875c8dbe279809a47dd1c32859": 1967501.880565,
         "0x58b89b7dbba3c7ba01ab2d5991489ce8c68944f1": 1893993.339346,
         "0x1bc291772dd943dff663a93a18dc36ce2ae1e3d6": 1892423.896069,
@@ -630,7 +628,7 @@
       "lenderKey": "COMPOUND_V3_USDT",
       "chainId": "10",
       "underlying": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
-      "totalSupply": 813646.763926,
+      "totalSupply": 812029.344891,
       "owners": {
         "0xac376cd0ef088e33268a2e90b031ff45a27a4b92": 1997385.813492,
         "0x5310538e6ed133ac2a276ba467422de1aacaba66": 1738926.834218,
@@ -857,7 +855,7 @@
         "0x7f2b000e7e45e37244e8161df6efdd1e144df4aa": 9092.26602,
         "0x192e824cbd8a149bb3bba61dfb2f1bb41a0cc0cf": 9031.905253,
         "0x8bccba207bb5598e49f997c4c6c5ad03fb7fe3e3": 8980.501603,
-        "0x17ab0f88b469557c0f8e198acd64efaa879b8b16": 8980.058509,
+        "0x17ab0f88b469557c0f8e198acd64efaa879b8b16": 8978.891236,
         "0x5ae40b91e12a500fae36cca0ee4a2e6b0f5aa4c2": 8977.756277,
         "0xc1ccb2034f4b5735c2d331d0d2b4a1c06175a08a": 8881.989225,
         "0x53f77b2e7d9663ab5f90724eda9ccdf2d3257996": 8834.564458,
@@ -1068,7 +1066,7 @@
       "lenderKey": "COMPOUND_V3_USDT",
       "chainId": "42161",
       "underlying": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
-      "totalSupply": 9930538.234222,
+      "totalSupply": 9930919.92318,
       "owners": {
         "0xd9bd04be0ece9095580756db19c81d9700b4f2fe": 13175603.497267,
         "0x9c89f595f5515609ad61f6fda94beff85ae6600e": 5676508.480205,
@@ -1164,7 +1162,7 @@
       "lenderKey": "COMPOUND_V3_WETH",
       "chainId": "1",
       "underlying": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-      "totalSupply": 51314.412189070754,
+      "totalSupply": 51315.12499198236,
       "owners": {
         "0xce27283c276f4aa7a7e302b24bfea7668e264877": 27945.667692411444,
         "0x53fb0162bc8d5eec2fb1532923c4f8997bace111": 6933.159391320332,
@@ -1183,7 +1181,7 @@
       "lenderKey": "COMPOUND_V3_WETH",
       "chainId": "10",
       "underlying": "0x4200000000000000000000000000000000000006",
-      "totalSupply": 500.8470283613341,
+      "totalSupply": 500.8698526776195,
       "owners": {
         "0x52ce75225e88efda375cb9038812d538687f4d5d": 345.2995414856574,
         "0x6c5d46df55ef2703922549f13eee8c064f923aaf": 318.4255265658455,
@@ -1270,7 +1268,7 @@
       "lenderKey": "COMPOUND_V3_WETH",
       "chainId": "42161",
       "underlying": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
-      "totalSupply": 789.064727055566,
+      "totalSupply": 793.0658019253244,
       "owners": {
         "0x44377949bcf05704a78801639668f9f5b0307951": 2554.96035081925,
         "0x52ce75225e88efda375cb9038812d538687f4d5d": 1927.8155525566717,
@@ -1402,6 +1400,7 @@
       "underlying": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
       "totalSupply": 162.40402400648102,
       "owners": {
+        "0xc42973b5496d6767ccfadd8612a3a12d4843a912": 491.4719823278519,
         "0x20f9b4cf601dc667c62a73c3ff8bafeaee4c54d0": 79.57201011282712,
         "0x8f1027cc0145e106122aa63e9e26e7afb7ace1f4": 15.422295125793392,
         "0xeff87e3a3dd1bbf142a7ddad30eb25cee7e4cd0c": 15.257198379362896,
@@ -1418,39 +1417,39 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26691942,
-      "rpcBlock": 26691942,
+      "subgraphBlock": 26699087,
+      "rpcBlock": 26699087,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "10": {
-      "subgraphBlock": 161208116,
-      "rpcBlock": 161208115,
+      "subgraphBlock": 161251334,
+      "rpcBlock": 161251333,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "137": {
-      "subgraphBlock": 99539659,
-      "rpcBlock": 99539660,
-      "blocksBehind": 1,
-      "minutesBehind": 0
-    },
-    "8453": {
-      "subgraphBlock": 74123219,
-      "rpcBlock": 74123217,
+      "subgraphBlock": 99597282,
+      "rpcBlock": 99597282,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
+    "8453": {
+      "subgraphBlock": 74555403,
+      "rpcBlock": 74555406,
+      "blocksBehind": 3,
+      "minutesBehind": 0
+    },
     "42161": {
-      "subgraphBlock": 535926123,
-      "rpcBlock": 535926120,
+      "subgraphBlock": 536232171,
+      "rpcBlock": 536232171,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "534352": {
-      "subgraphBlock": 37094397,
-      "rpcBlock": 37094398,
-      "blocksBehind": 1,
+      "subgraphBlock": 37137601,
+      "rpcBlock": 37137601,
+      "blocksBehind": 0,
       "minutesBehind": 0
     }
   }

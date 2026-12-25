@@ -1,13 +1,13 @@
 {
   "lenderKey": "VENUS",
-  "fetchedAt": "2026-12-24T15:10:06.313Z",
+  "fetchedAt": "2026-12-25T15:16:33.564Z",
   "markets": {
     "VENUS:56:0x0000000000000000000000000000000000000000": {
       "marketUid": "VENUS:56:0x0000000000000000000000000000000000000000",
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x0000000000000000000000000000000000000000",
-      "totalSupply": 510904.6219967758,
+      "totalSupply": 510502.92505086376,
       "owners": {
         "0x4c3d4ea508c54009c198eef099ea7331ce845dc8": 243462.02156482576,
         "0x3bba62f3abcffdd37ee124ace8557b3d4e2b8bce": 89813.61418902647,
@@ -52,7 +52,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x0d8ce2a99bb6e3b7db580ed848240e4a0f9ae153",
-      "totalSupply": 132878.10372524647,
+      "totalSupply": 132664.3087417431,
       "owners": {
         "0xcf522ce2759a959299b5a7b4e84294809a16064a": 53321.14118065669,
         "0x3825e3811e15c5e8e6ea9a44e402362708e9d98a": 20601.432355384375,
@@ -77,7 +77,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
-      "totalSupply": 12454035.537682194,
+      "totalSupply": 12412453.48102984,
       "owners": {
         "0x3e8734ec146c981e3ed1f6b582d447dde701d90c": 5168560.836024857,
         "0xf8587bfb4d3e0b31029efa09d595ee6179ddfeaa": 2238121.7172372025,
@@ -89,7 +89,6 @@
         "0x61825c8dd51742d3231b89f1b875f76a8b0b1e2a": 247799.4515570496,
         "0xec45af64cdf61a3b8efeec7cbadc861b61dff1e4": 172005.20125128896,
         "0xc8e212e11620820ce8465523991c3e57d2baf9b0": 159261.12336043283,
-        "0x15cfce5b703b441b2e7795f11fdfcc7fe3a3bb11": 145001.38263007705,
         "0x3ddd089f51a5471ae7c17b9f519146a4f7bde1ad": 140363.53476933736,
         "0xa4e227aa97a10276b011c7e7b5a5ea5d96ba3b1e": 132402.66212094322
       }
@@ -99,7 +98,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x0e5aa174d4f31b757a237eb1999de151596788b0",
-      "totalSupply": 6941498.933287931,
+      "totalSupply": 3163169.2971887602,
       "owners": {
         "0xf5ec92db4882b44865408a27364d0d330cf7b4e1": 353030.26866724656,
         "0x7b5f21e7ae2ca5c299f5e68cc667366b98b841f0": 280674.4108924236,
@@ -110,8 +109,11 @@
         "0x33bf611f7d92117a0875f4d7628017bbcd6e45b5": 130351.80840348355,
         "0xfce889ba7afde7428acaa3ef146b1bd526e78a19": 130351.58702665256,
         "0x71ebf7c53dc9d6595f6c128c54d51df45a301f10": 130351.50989120256,
-        "0xe4f683b80e8e141313dd5f2d0066f66e454a57bf": 99427.418278266,
-        "0x298953fb089e9b5cd5e92f8c4feda94e3bf4c5f7": 99120.46229760515
+        "0xe4f683b80e8e141313dd5f2d0066f66e454a57bf": 129586.7201920166,
+        "0x298953fb089e9b5cd5e92f8c4feda94e3bf4c5f7": 99120.46229760515,
+        "0xd98a1b4082052b57e5688a69d07263c4b7963c5d": 48561.78780887874,
+        "0xd6755e4556b2b11481e75462d71d4a243d2ce6cc": 38741.06335013356,
+        "0xeba4b3c462b9c16f7ccaf4be6f4d3c17c377411e": 33922.262045902076
       }
     },
     "VENUS:56:0x1346b618dc92810ec74163e4c27004c921d446a5": {
@@ -178,7 +180,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x18afdacf30f8671021dec4b78297e39d2fe87226",
-      "totalSupply": 14345022.102427885,
+      "totalSupply": 14375423.787313303,
       "owners": {
         "0x7b5f21e7ae2ca5c299f5e68cc667366b98b841f0": 1151676.5091975764,
         "0x1fb0e9d52ec22f5606a97a4381efb244c653452c": 861917.4964745478,
@@ -192,8 +194,8 @@
         "0x298953fb089e9b5cd5e92f8c4feda94e3bf4c5f7": 348670.0707383385,
         "0x61825c8dd51742d3231b89f1b875f76a8b0b1e2a": 293937.30934058345,
         "0x535469eb1e1a4338fc9085202fe2758b8071278a": 245596.65180644038,
-        "0xd98a1b4082052b57e5688a69d07263c4b7963c5d": 175224.24642517904,
-        "0xe4f683b80e8e141313dd5f2d0066f66e454a57bf": 150543.40902555655,
+        "0xd98a1b4082052b57e5688a69d07263c4b7963c5d": 180006.8163351042,
+        "0xe4f683b80e8e141313dd5f2d0066f66e454a57bf": 151356.74647218833,
         "0xdf51a4e2d09c8dd2535542286746d3402b48604e": 149249.1878263464
       }
     },
@@ -202,7 +204,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3",
-      "totalSupply": 1467937.9183401116,
+      "totalSupply": 1469834.2787444033,
       "owners": {
         "0xf887bd34d36c60b76d461b064c1fe247206f275b": 500304.4504258653,
         "0x290f5566a5269a52ad70d01ac860456b3b964f01": 185665.9908174206,
@@ -222,7 +224,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe",
-      "totalSupply": 6377078.227895409,
+      "totalSupply": 6384931.878532194,
       "owners": {
         "0x2e70ac4c4393e75725d8d868913e1eaff155fd5f": 1319308.3320566812,
         "0xbb01f59c6d485b68359150a84e4c6958435a2fe2": 308748.60225087986,
@@ -272,7 +274,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
-      "totalSupply": 15361.357618270584,
+      "totalSupply": 15345.781911129116,
       "owners": {
         "0x3e8734ec146c981e3ed1f6b582d447dde701d90c": 2285.0955316003383,
         "0xe88ab6fa7f02c3ed96985de5e50cca7ceea54d4e": 1495.33725765577,
@@ -297,7 +299,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x23ae4fd8e7844cdbc97775496ebd0e8248656028",
-      "totalSupply": 2.6216655922958108,
+      "totalSupply": 2.6234907793099924,
       "owners": {
         "0xd4da14dabe00acfe3e22b0e93a76f97e7f0aac77": 0.9448963930198121,
         "0xcbe522e951d9b1ba4ea119d8e5e8e45ffab2ba4f": 0.4642677175851974,
@@ -363,7 +365,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
-      "totalSupply": 4056759.839330986,
+      "totalSupply": 4056628.7087053135,
       "owners": {
         "0x4f43d4173227bf19b180f1f54804bf2c9045297b": 474468.1177157323,
         "0x7d15349aeb0145b36b4d3d00f185702e1640d1f1": 307148.2998510809,
@@ -495,22 +497,21 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x55d398326f99059ff775485246999027b3197955",
-      "totalSupply": 147630695.4199915,
+      "totalSupply": 141119623.1469121,
       "owners": {
         "0xac3e216bd55860912062a4027a03b99587b7ffc7": 30000000,
-        "0xc9e6ced9589363f8dc5695be2c79ab4ddaecc94b": 16524573.606083564,
-        "0x67f8302656530652756c100a4e2ae48434ca5a77": 11028683.029701825,
+        "0xc9e6ced9589363f8dc5695be2c79ab4ddaecc94b": 16514538.997147297,
         "0xd183f2bbf8b28d9fec8367cb06fe72b88778c86b": 10000000,
         "0x3e8734ec146c981e3ed1f6b582d447dde701d90c": 6150633.219867112,
-        "0xb962e0b467e4eda5b8df916c5756f9753d46914f": 5347882.795772328,
-        "0x9400f8ad57e9e0f352345935d6d3175975eb1d9f": 3903119.2280084915,
+        "0x67f8302656530652756c100a4e2ae48434ca5a77": 6000250.653627961,
+        "0xb962e0b467e4eda5b8df916c5756f9753d46914f": 5346622.1554359915,
+        "0x9400f8ad57e9e0f352345935d6d3175975eb1d9f": 4157496.425998195,
+        "0xcfb9bef5f7b748ac72311f057f3a888bc73334d9": 2390878.349678874,
         "0xbae17002e6080acfb284a222f8c9ca9b0a572c4f": 2341025.580589963,
         "0x4f14485da248b71d3dd755a920d0ebfefce1d966": 2308040.694477178,
-        "0xcfb9bef5f7b748ac72311f057f3a888bc73334d9": 2298643.6236534785,
         "0x2c789cf18dd172dad075e5af94f59b84bc16895d": 2056729.9999999998,
         "0xf76d9cfd08df91491680313b1a5b44307129cda9": 1688844.4156931427,
-        "0x4865c4c96d0ac0f912108572a4c514ea94738e6e": 1501301.797156391,
-        "0x076f3814a9f7e4d8f4ddb653850af7400d3182a1": 1498489.4399690253
+        "0x4865c4c96d0ac0f912108572a4c514ea94738e6e": 1501301.797156391
       }
     },
     "VENUS:56:0x570a5d26f7765ecb712c0924e4de545b89fd43df": {
@@ -518,7 +519,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x570a5d26f7765ecb712c0924e4de545b89fd43df",
-      "totalSupply": 20617.36245949089,
+      "totalSupply": 20660.550358174365,
       "owners": {
         "0x95f1fe0559f2d8b1fa0f2b3c9efa22cc59ff3be0": 1536.8298547063816,
         "0xd9d3dd56936f90ea4c7677f554dfefd45ef6df0f": 1271.7999642390075,
@@ -620,7 +621,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
-      "totalSupply": 4702.39494136764,
+      "totalSupply": 4739.513101170648,
       "owners": {
         "0x1e7ffb649152ce1306314e531a98e91d76a861ae": 576.972845188957,
         "0xe88ab6fa7f02c3ed96985de5e50cca7ceea54d4e": 311.34736679839926,
@@ -632,7 +633,7 @@
         "0x10a2dfb788a57587e6dead219fb2829b8ead9d7b": 121.62772555875642,
         "0xb81a0e6c38c3fec8a171cfe9631f60127a0c5bfd": 111.99989783493825,
         "0xbfa4367742a55c71df1c0d4772f7b8615b15f03e": 111.07504621917727,
-        "0x96145d068c49ac0d4325d981f8eae59a41cf8bf1": 92.82637616175009,
+        "0x96145d068c49ac0d4325d981f8eae59a41cf8bf1": 104.37265878058705,
         "0xccecc8286c615c0bdb96cd8062f059b0c7920088": 90.08591635554892,
         "0xfad29c8b255011dc4dc0e87f879ab9032d8f085d": 82.93586882007403,
         "0xda905450166c6574cee0cd276b898f62d7368ee9": 80.00039106488055,
@@ -649,7 +650,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x77734e70b6e88b4d82fe632a168edf6e700912b6",
-      "totalSupply": 11076.312732809985,
+      "totalSupply": 11076.304127359825,
       "owners": {
         "0x751d833e461a1a4d7c3431d512ac4245df7f0a03": 2004.3359653704838,
         "0x611ed5a58e7cc7a24147964792bf069a5258b0e5": 1235.0467421111002,
@@ -697,12 +698,12 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
-      "totalSupply": 27752826.420485165,
+      "totalSupply": 27494022.652368713,
       "owners": {
         "0x3e8734ec146c981e3ed1f6b582d447dde701d90c": 2634583.641239184,
         "0xf9597e0364df5480f3002320f328a881de8f8976": 2553686.0560961463,
         "0x93da7794a98a27cf57cb1f58b36c229dd2eba5e1": 2058361.1903121788,
-        "0x299d9be7cefff91c68f13f267d525cfc18e965ef": 1179920.955633627,
+        "0x299d9be7cefff91c68f13f267d525cfc18e965ef": 1018912.0416746634,
         "0x077339d6f1e3c61725326644765abc93329404bf": 1005499.3451874254,
         "0xb78c0b9355e38819c46d57d06353f4913fa1d5ee": 929716.5112652964,
         "0x5c072afdc73bcb793d8fb9945fa6328591f7bf5b": 861589.3922616484,
@@ -717,12 +718,12 @@
         "0x8d985b053c12e20e5f6ccb4d77839eaffd368ff6": 428354.47033693705,
         "0x7485704d8b6cebd1411f5aafeb063e6f2816069a": 427406.29125983943,
         "0x702f7741a77b763e691c0a35e04448f1bf1c7beb": 418801.9490335719,
-        "0xbf45a2e9bba728037a714380899fd7c4ee587312": 396701.97383729083,
+        "0xbf45a2e9bba728037a714380899fd7c4ee587312": 396759.7224087801,
         "0x07a9e9b65ff70cdfeb20a1fd46cdf1e1d5f75860": 372652.42750534636,
         "0x3178490d60b5cceaa5a79fd4d9050c7405bab80c": 338730.13408313424,
         "0xc6396e4dd7642208f83b4bf955bbd2a602432c1d": 319660.3351587282,
         "0x0a1f2b9cc7bdec5191e1aa64fb1a1b8ebfeefee6": 315269.3039021794,
-        "0x6657bb680bf35df9aacfd1b7e7fd25db9720e3e1": 312571.0573085023
+        "0x45055fb26f2ab3bf738b4d91112b500b05220546": 277408.3069404958
       }
     },
     "VENUS:56:0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d": {
@@ -730,7 +731,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
-      "totalSupply": 382242.5451626426,
+      "totalSupply": 382307.66019005975,
       "owners": {
         "0x3e8734ec146c981e3ed1f6b582d447dde701d90c": 360922.0901741693,
         "0xeaeb0b27e39f1220ca6694edc282e634fc154993": 198450.8490228855,
@@ -747,7 +748,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0x8ff795a6f4d97e7887c79bea79aba5cc76444adf",
-      "totalSupply": 1758.14973812062,
+      "totalSupply": 1758.1086666746558,
       "owners": {
         "0xf9597e0364df5480f3002320f328a881de8f8976": 499.9999999999053,
         "0x42f6b64b9f38aff455fb943a60dfeffcddd9ca30": 200.00000520285295,
@@ -771,7 +772,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xa2e3356610840701bdf5611a53974510ae27e2e1",
-      "totalSupply": 10396.039245317319,
+      "totalSupply": 10393.226000481605,
       "owners": {
         "0x563617b87d8bb3f2f14bb5a581f2e19f80b52008": 3423.7589087777933,
         "0xcc327ac1aec14f140ed5177ce83c50875aa478af": 1430.9561743789773,
@@ -795,9 +796,9 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xb0b84d294e0c75a6abe60171b70edeb2efd14a1b",
-      "totalSupply": 1063.9434319763805,
+      "totalSupply": 1065.1640991748477,
       "owners": {
-        "0x7b5f21e7ae2ca5c299f5e68cc667366b98b841f0": 678.9472806681583,
+        "0x7b5f21e7ae2ca5c299f5e68cc667366b98b841f0": 680.1679478695959,
         "0x3efed426257b1493e4fad8f54361649642f5b43e": 83.5242999985447,
         "0x04b917bff85f5400e87866111a3e46b4ed82e40d": 71.78797933382609,
         "0x5956b6e3e2608fd2be157a6c1a2c52faa7266457": 62.30101281623233,
@@ -811,7 +812,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xba2ae424d960c26247dd6c32edc70b295c744c43",
-      "totalSupply": 69374511.97702883,
+      "totalSupply": 69383497.93585525,
       "owners": {
         "0xae7ca78b255d763dcbebf166b15cdacc6671ac11": 44707600.94867395,
         "0x36a050412491e75c0c15a0a12e12eb287ffc5a26": 8611644.06341924,
@@ -826,7 +827,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
-      "totalSupply": 100011.2915187592,
+      "totalSupply": 100011.98855144915,
       "owners": {
         "0xac3e216bd55860912062a4027a03b99587b7ffc7": 19999.999999996875,
         "0x215462dc79523ac795216e1baa27586840fa9382": 1679.947048099593,
@@ -838,7 +839,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1",
-      "totalSupply": 133.70422453021683,
+      "totalSupply": 133.71942520021685,
       "owners": {
         "0xf627b05241f23520a3c48a494e04f4de6ef34ddd": 80.47699999346662,
         "0xf0158df5d3dcb12d19254f31fa2a9b1ff3e03e99": 36.2440759732756,
@@ -936,9 +937,9 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xce24439f2d9c6a2289f741120fe202248b666666",
-      "totalSupply": 38770725.60581109,
+      "totalSupply": 34963870.8879362,
       "owners": {
-        "0x8a680f77a5367fa7cd33a02f51896cb1d55159c3": 17873102.612277284,
+        "0x8a680f77a5367fa7cd33a02f51896cb1d55159c3": 14065616.700875936,
         "0x176f3dab24a159341c0509bb36b833e7fdd0a132": 11564000,
         "0xc1b6f1908748f45ef94711a49d3c82d9cb5b082a": 9211153.87690292
       }
@@ -948,7 +949,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3",
-      "totalSupply": 1823414.431876,
+      "totalSupply": 1823366.069866,
       "owners": {
         "0x54b80da1b450d38caaf5d3804b5070f2770e661d": 987572.60251,
         "0xb7db55e85e9ab2b800a52c936ce4ab33adb5fe6b": 159658.564318,
@@ -967,7 +968,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
-      "totalSupply": 1149298.893662985,
+      "totalSupply": 1149302.414575477,
       "owners": {
         "0xba2402ca08426f31f6f9d8bfb6b9742f22157ebd": 485852.84704170004,
         "0xc0556d54d2f04ff93c0c1fac6a9a37de88793d75": 193989.88460949867,
@@ -1045,7 +1046,7 @@
       "lenderKey": "VENUS",
       "chainId": "56",
       "underlying": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
-      "totalSupply": 129758.16627117094,
+      "totalSupply": 129754.97109866184,
       "owners": {
         "0xd19d9275bca072415318ee681fb36d184bb44734": 35543.607091315454,
         "0x89093fce26d6be5b4416c6db9b59f1e83abaa3cc": 5129.051259436676,
@@ -1094,8 +1095,8 @@
   },
   "chainFreshness": {
     "56": {
-      "subgraphBlock": 141238200,
-      "rpcBlock": 141238202,
+      "subgraphBlock": 141430951,
+      "rpcBlock": 141430953,
       "blocksBehind": 2,
       "minutesBehind": 0
     }

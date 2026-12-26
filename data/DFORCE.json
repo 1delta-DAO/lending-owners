@@ -1,6 +1,6 @@
 {
   "lenderKey": "DFORCE",
-  "fetchedAt": "2026-12-25T09:58:57.195Z",
+  "fetchedAt": "2026-12-26T09:31:08.603Z",
   "markets": {
     "DFORCE:1:0x0000000000000000000000000000000000000000": {
       "marketUid": "DFORCE:1:0x0000000000000000000000000000000000000000",
@@ -260,7 +260,7 @@
       "underlying": "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb",
       "totalSupply": 0.17697923259843254,
       "owners": {
-        "0xb9802440b4501111769cfb508f947f492467e58f": 0.0169345263925654,
+        "0xb9802440b4501111769cfb508f947f492467e58f": 0.016923164139019863,
         "0x90cd03a2dc6bdbd6d24eeb69f3fdebaddd1459af": 0.01
       }
     },
@@ -858,26 +858,26 @@
   },
   "chainFreshness": {
     "1": {
-      "subgraphBlock": 26706637,
-      "rpcBlock": 26706637,
+      "subgraphBlock": 26713646,
+      "rpcBlock": 26713646,
       "blocksBehind": 0,
       "minutesBehind": 0
     },
     "10": {
-      "subgraphBlock": 161296981,
-      "rpcBlock": 161296981,
-      "blocksBehind": 0,
-      "minutesBehind": 0
-    },
-    "56": {
-      "subgraphBlock": 141388636,
-      "rpcBlock": 141388637,
+      "subgraphBlock": 161339346,
+      "rpcBlock": 161339347,
       "blocksBehind": 1,
       "minutesBehind": 0
     },
+    "56": {
+      "subgraphBlock": 141576844,
+      "rpcBlock": 141576844,
+      "blocksBehind": 0,
+      "minutesBehind": 0
+    },
     "42161": {
-      "subgraphBlock": 536551284,
-      "rpcBlock": 536551281,
+      "subgraphBlock": 536832588,
+      "rpcBlock": 536832587,
       "blocksBehind": 0,
       "minutesBehind": 0
     }
